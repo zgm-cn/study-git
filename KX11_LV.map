@@ -1,0 +1,2463 @@
+Archive member included to satisfy reference by file (symbol)
+
+d:/yuntuide/tools/bin/../lib/gcc/arm-none-eabi/10.3.1/thumb/v6-m/nofp\libgcc.a(_udivsi3.o)
+                              App\PwrM\PwrM.o (__aeabi_uidiv)
+d:/yuntuide/tools/bin/../lib/gcc/arm-none-eabi/10.3.1/thumb/v6-m/nofp\libgcc.a(_divsi3.o)
+                              Ecu\IoHwAb\src\IoHwAb_InPut.o (__aeabi_idiv)
+d:/yuntuide/tools/bin/../lib/gcc/arm-none-eabi/10.3.1/thumb/v6-m/nofp\libgcc.a(_dvmd_tls.o)
+                              d:/yuntuide/tools/bin/../lib/gcc/arm-none-eabi/10.3.1/thumb/v6-m/nofp\libgcc.a(_udivsi3.o) (__aeabi_idiv0)
+d:/yuntuide/tools/bin/../lib/gcc/arm-none-eabi/10.3.1/thumb/v6-m/nofp\libgcc.a(_aeabi_uldivmod.o)
+                              Mcal\platform\drivers\src\lptmr\lptmr_driver.o (__aeabi_uldivmod)
+d:/yuntuide/tools/bin/../lib/gcc/arm-none-eabi/10.3.1/thumb/v6-m/nofp\libgcc.a(_muldi3.o)
+                              Mcal\platform\drivers\src\etmr\etmr_pwm_driver.o (__aeabi_lmul)
+d:/yuntuide/tools/bin/../lib/gcc/arm-none-eabi/10.3.1/thumb/v6-m/nofp\libgcc.a(_udivmoddi4.o)
+                              d:/yuntuide/tools/bin/../lib/gcc/arm-none-eabi/10.3.1/thumb/v6-m/nofp\libgcc.a(_aeabi_uldivmod.o) (__udivmoddi4)
+d:/yuntuide/tools/bin/../lib/gcc/arm-none-eabi/10.3.1/thumb/v6-m/nofp\libgcc.a(_clzdi2.o)
+                              d:/yuntuide/tools/bin/../lib/gcc/arm-none-eabi/10.3.1/thumb/v6-m/nofp\libgcc.a(_udivmoddi4.o) (__clzdi2)
+d:/yuntuide/tools/bin/../lib/gcc/arm-none-eabi/10.3.1/thumb/v6-m/nofp\libgcc.a(_clzsi2.o)
+                              d:/yuntuide/tools/bin/../lib/gcc/arm-none-eabi/10.3.1/thumb/v6-m/nofp\libgcc.a(_clzdi2.o) (__clzsi2)
+d:/yuntuide/tools/bin/../lib/gcc/arm-none-eabi/10.3.1/../../../../arm-none-eabi/lib/thumb/v6-m/nofp\libg.a(lib_a-exit.o)
+                              d:/yuntuide/tools/bin/../lib/gcc/arm-none-eabi/10.3.1/../../../../arm-none-eabi/lib/thumb/v6-m/nofp/crt0.o (exit)
+d:/yuntuide/tools/bin/../lib/gcc/arm-none-eabi/10.3.1/../../../../arm-none-eabi/lib/thumb/v6-m/nofp\libg.a(lib_a-impure.o)
+                              d:/yuntuide/tools/bin/../lib/gcc/arm-none-eabi/10.3.1/../../../../arm-none-eabi/lib/thumb/v6-m/nofp\libg.a(lib_a-exit.o) (_global_impure_ptr)
+d:/yuntuide/tools/bin/../lib/gcc/arm-none-eabi/10.3.1/../../../../arm-none-eabi/lib/thumb/v6-m/nofp\libg.a(lib_a-init.o)
+                              d:/yuntuide/tools/bin/../lib/gcc/arm-none-eabi/10.3.1/../../../../arm-none-eabi/lib/thumb/v6-m/nofp/crt0.o (__libc_init_array)
+d:/yuntuide/tools/bin/../lib/gcc/arm-none-eabi/10.3.1/../../../../arm-none-eabi/lib/thumb/v6-m/nofp\libg.a(lib_a-memset.o)
+                              d:/yuntuide/tools/bin/../lib/gcc/arm-none-eabi/10.3.1/../../../../arm-none-eabi/lib/thumb/v6-m/nofp/crt0.o (memset)
+d:/yuntuide/tools/bin/../lib/gcc/arm-none-eabi/10.3.1/../../../../arm-none-eabi/lib/thumb/v6-m/nofp\libg.a(lib_a-__call_atexit.o)
+                              d:/yuntuide/tools/bin/../lib/gcc/arm-none-eabi/10.3.1/../../../../arm-none-eabi/lib/thumb/v6-m/nofp\libg.a(lib_a-exit.o) (__call_exitprocs)
+d:/yuntuide/tools/bin/../lib/gcc/arm-none-eabi/10.3.1/../../../../arm-none-eabi/lib/thumb/v6-m/nofp\libg.a(lib_a-atexit.o)
+                              d:/yuntuide/tools/bin/../lib/gcc/arm-none-eabi/10.3.1/../../../../arm-none-eabi/lib/thumb/v6-m/nofp\libg.a(lib_a-__call_atexit.o) (atexit)
+d:/yuntuide/tools/bin/../lib/gcc/arm-none-eabi/10.3.1/../../../../arm-none-eabi/lib/thumb/v6-m/nofp\libg.a(lib_a-fini.o)
+                              d:/yuntuide/tools/bin/../lib/gcc/arm-none-eabi/10.3.1/../../../../arm-none-eabi/lib/thumb/v6-m/nofp\libg.a(lib_a-__call_atexit.o) (__libc_fini_array)
+d:/yuntuide/tools/bin/../lib/gcc/arm-none-eabi/10.3.1/../../../../arm-none-eabi/lib/thumb/v6-m/nofp\libg.a(lib_a-lock.o)
+                              d:/yuntuide/tools/bin/../lib/gcc/arm-none-eabi/10.3.1/../../../../arm-none-eabi/lib/thumb/v6-m/nofp\libg.a(lib_a-__call_atexit.o) (__retarget_lock_acquire_recursive)
+d:/yuntuide/tools/bin/../lib/gcc/arm-none-eabi/10.3.1/../../../../arm-none-eabi/lib/thumb/v6-m/nofp\libg.a(lib_a-__atexit.o)
+                              d:/yuntuide/tools/bin/../lib/gcc/arm-none-eabi/10.3.1/../../../../arm-none-eabi/lib/thumb/v6-m/nofp\libg.a(lib_a-atexit.o) (__register_exitproc)
+
+Discarded input sections
+
+ .text          0x00000000        0x0 d:/yuntuide/tools/bin/../lib/gcc/arm-none-eabi/10.3.1/thumb/v6-m/nofp/crti.o
+ .data          0x00000000        0x0 d:/yuntuide/tools/bin/../lib/gcc/arm-none-eabi/10.3.1/thumb/v6-m/nofp/crti.o
+ .bss           0x00000000        0x0 d:/yuntuide/tools/bin/../lib/gcc/arm-none-eabi/10.3.1/thumb/v6-m/nofp/crti.o
+ .data          0x00000000        0x4 d:/yuntuide/tools/bin/../lib/gcc/arm-none-eabi/10.3.1/thumb/v6-m/nofp/crtbegin.o
+ .rodata        0x00000000       0x24 d:/yuntuide/tools/bin/../lib/gcc/arm-none-eabi/10.3.1/thumb/v6-m/nofp/crtbegin.o
+ .text          0x00000000       0x80 d:/yuntuide/tools/bin/../lib/gcc/arm-none-eabi/10.3.1/../../../../arm-none-eabi/lib/thumb/v6-m/nofp/crt0.o
+ .data          0x00000000        0x0 d:/yuntuide/tools/bin/../lib/gcc/arm-none-eabi/10.3.1/../../../../arm-none-eabi/lib/thumb/v6-m/nofp/crt0.o
+ .bss           0x00000000        0x0 d:/yuntuide/tools/bin/../lib/gcc/arm-none-eabi/10.3.1/../../../../arm-none-eabi/lib/thumb/v6-m/nofp/crt0.o
+ .ARM.extab     0x00000000        0x0 d:/yuntuide/tools/bin/../lib/gcc/arm-none-eabi/10.3.1/../../../../arm-none-eabi/lib/thumb/v6-m/nofp/crt0.o
+ .ARM.exidx     0x00000000       0x10 d:/yuntuide/tools/bin/../lib/gcc/arm-none-eabi/10.3.1/../../../../arm-none-eabi/lib/thumb/v6-m/nofp/crt0.o
+ .ARM.attributes
+                0x00000000       0x1b d:/yuntuide/tools/bin/../lib/gcc/arm-none-eabi/10.3.1/../../../../arm-none-eabi/lib/thumb/v6-m/nofp/crt0.o
+ .text          0x00000000        0x0 App\Diag\Diag.o
+ .data          0x00000000        0x0 App\Diag\Diag.o
+ .bss           0x00000000        0x0 App\Diag\Diag.o
+ .text          0x00000000        0x0 App\LightControl\LightControl.o
+ .data          0x00000000        0x0 App\LightControl\LightControl.o
+ .bss           0x00000000        0x0 App\LightControl\LightControl.o
+ .text.LigFunc_GetLampStatus
+                0x00000000       0x1c App\LightControl\LightControl.o
+ .text          0x00000000        0x0 App\PwrM\PwrM.o
+ .data          0x00000000        0x0 App\PwrM\PwrM.o
+ .bss           0x00000000        0x0 App\PwrM\PwrM.o
+ .text          0x00000000        0x0 App\TherDerate\TherDerate.o
+ .data          0x00000000        0x0 App\TherDerate\TherDerate.o
+ .bss           0x00000000        0x0 App\TherDerate\TherDerate.o
+ .text          0x00000000        0x0 App\main.o
+ .data          0x00000000        0x0 App\main.o
+ .bss           0x00000000        0x0 App\main.o
+ .text          0x00000000        0x0 Ecu\EcuM\EcuM.o
+ .data          0x00000000        0x0 Ecu\EcuM\EcuM.o
+ .bss           0x00000000        0x0 Ecu\EcuM\EcuM.o
+ .text          0x00000000        0x0 Ecu\IoHwAb\src\IoHwAb.o
+ .data          0x00000000        0x0 Ecu\IoHwAb\src\IoHwAb.o
+ .bss           0x00000000        0x0 Ecu\IoHwAb\src\IoHwAb.o
+ .text          0x00000000        0x0 Ecu\IoHwAb\src\IoHwAb_InPut.o
+ .data          0x00000000        0x0 Ecu\IoHwAb\src\IoHwAb_InPut.o
+ .bss           0x00000000        0x0 Ecu\IoHwAb\src\IoHwAb_InPut.o
+ .text          0x00000000        0x0 Ecu\IoHwAb\src\IoHwAb_OutPut.o
+ .data          0x00000000        0x0 Ecu\IoHwAb\src\IoHwAb_OutPut.o
+ .bss           0x00000000        0x0 Ecu\IoHwAb\src\IoHwAb_OutPut.o
+ .text          0x00000000        0x0 Ecu\IoHwAb\src\IoHwAb_Temp.o
+ .data          0x00000000        0x0 Ecu\IoHwAb\src\IoHwAb_Temp.o
+ .bss           0x00000000        0x0 Ecu\IoHwAb\src\IoHwAb_Temp.o
+ .text          0x00000000        0x0 Ecu\IoHwAb\src\IoHwAb_Voltage.o
+ .data          0x00000000        0x0 Ecu\IoHwAb\src\IoHwAb_Voltage.o
+ .bss           0x00000000        0x0 Ecu\IoHwAb\src\IoHwAb_Voltage.o
+ .text          0x00000000        0x0 Ecu\Tm\Tm.o
+ .data          0x00000000        0x0 Ecu\Tm\Tm.o
+ .bss           0x00000000        0x0 Ecu\Tm\Tm.o
+ .text.Tm_ShiftTimer
+                0x00000000       0x24 Ecu\Tm\Tm.o
+ .text.Tm_BusyWait
+                0x00000000       0x2c Ecu\Tm\Tm.o
+ .text          0x00000000        0x0 Mcal\Adc\Source\Adc.o
+ .data          0x00000000        0x0 Mcal\Adc\Source\Adc.o
+ .bss           0x00000000        0x0 Mcal\Adc\Source\Adc.o
+ .text.Adc_StopGroupConversion
+                0x00000000       0xd8 Mcal\Adc\Source\Adc.o
+ .text          0x00000000        0x0 Mcal\Adc\Source\Adc_Lld.o
+ .data          0x00000000        0x0 Mcal\Adc\Source\Adc_Lld.o
+ .bss           0x00000000        0x0 Mcal\Adc\Source\Adc_Lld.o
+ .text          0x00000000        0x0 Mcal\Adc\Source\Adc_PBcfg.o
+ .data          0x00000000        0x0 Mcal\Adc\Source\Adc_PBcfg.o
+ .bss           0x00000000        0x0 Mcal\Adc\Source\Adc_PBcfg.o
+ .text          0x00000000        0x0 Mcal\Dio\src\Dio.o
+ .data          0x00000000        0x0 Mcal\Dio\src\Dio.o
+ .bss           0x00000000        0x0 Mcal\Dio\src\Dio.o
+ .text          0x00000000        0x0 Mcal\Gpt\src\Gpt.o
+ .data          0x00000000        0x0 Mcal\Gpt\src\Gpt.o
+ .bss           0x00000000        0x0 Mcal\Gpt\src\Gpt.o
+ .text.Gpt_StopTimer
+                0x00000000       0x44 Mcal\Gpt\src\Gpt.o
+ .text          0x00000000        0x0 Mcal\Gpt\src\Gpt_Lld_Lptmr.o
+ .data          0x00000000        0x0 Mcal\Gpt\src\Gpt_Lld_Lptmr.o
+ .bss           0x00000000        0x0 Mcal\Gpt\src\Gpt_Lld_Lptmr.o
+ .text.Gpt_Lld_Lptmr_StopTimer
+                0x00000000       0x1c Mcal\Gpt\src\Gpt_Lld_Lptmr.o
+ .text.Gpt_Lld_Lptmr_GetTimeRemaining
+                0x00000000       0x3c Mcal\Gpt\src\Gpt_Lld_Lptmr.o
+ .text          0x00000000        0x0 Mcal\Gpt\src\Gpt_Lld_Ptmr.o
+ .data          0x00000000        0x0 Mcal\Gpt\src\Gpt_Lld_Ptmr.o
+ .bss           0x00000000        0x0 Mcal\Gpt\src\Gpt_Lld_Ptmr.o
+ .text.Gpt_Lld_Ptmr_StopChannel
+                0x00000000       0x44 Mcal\Gpt\src\Gpt_Lld_Ptmr.o
+ .text.Gpt_Lld_Ptmr_GetChTimeRemaining
+                0x00000000       0x40 Mcal\Gpt\src\Gpt_Lld_Ptmr.o
+ .text          0x00000000        0x0 Mcal\Gpt\src\Gpt_Mld.o
+ .data          0x00000000        0x0 Mcal\Gpt\src\Gpt_Mld.o
+ .bss           0x00000000        0x0 Mcal\Gpt\src\Gpt_Mld.o
+ .text.Gpt_Mld_StopTimer
+                0x00000000       0x4a Mcal\Gpt\src\Gpt_Mld.o
+ .text          0x00000000        0x0 Mcal\Gpt\src\Gpt_PBcfg.o
+ .data          0x00000000        0x0 Mcal\Gpt\src\Gpt_PBcfg.o
+ .bss           0x00000000        0x0 Mcal\Gpt\src\Gpt_PBcfg.o
+ .text          0x00000000        0x0 Mcal\Mcu\src\Mcu.o
+ .data          0x00000000        0x0 Mcal\Mcu\src\Mcu.o
+ .bss           0x00000000        0x0 Mcal\Mcu\src\Mcu.o
+ .text          0x00000000        0x0 Mcal\Mcu\src\Mcu_PBcfg.o
+ .data          0x00000000        0x0 Mcal\Mcu\src\Mcu_PBcfg.o
+ .bss           0x00000000        0x0 Mcal\Mcu\src\Mcu_PBcfg.o
+ .text          0x00000000        0x0 Mcal\Port\src\Port.o
+ .data          0x00000000        0x0 Mcal\Port\src\Port.o
+ .bss           0x00000000        0x0 Mcal\Port\src\Port.o
+ .text          0x00000000        0x0 Mcal\Port\src\Port_PBcfg.o
+ .data          0x00000000        0x0 Mcal\Port\src\Port_PBcfg.o
+ .bss           0x00000000        0x0 Mcal\Port\src\Port_PBcfg.o
+ .text          0x00000000        0x0 Mcal\Pwm\src\Pwm.o
+ .data          0x00000000        0x0 Mcal\Pwm\src\Pwm.o
+ .bss           0x00000000        0x0 Mcal\Pwm\src\Pwm.o
+ .text          0x00000000        0x0 Mcal\Pwm\src\Pwm_Mld.o
+ .data          0x00000000        0x0 Mcal\Pwm\src\Pwm_Mld.o
+ .bss           0x00000000        0x0 Mcal\Pwm\src\Pwm_Mld.o
+ .text          0x00000000        0x0 Mcal\Pwm\src\Pwm_PBcfg.o
+ .data          0x00000000        0x0 Mcal\Pwm\src\Pwm_PBcfg.o
+ .bss           0x00000000        0x0 Mcal\Pwm\src\Pwm_PBcfg.o
+ .text          0x00000000        0x0 Mcal\Wdg\src\Wdg.o
+ .data          0x00000000        0x0 Mcal\Wdg\src\Wdg.o
+ .bss           0x00000000        0x0 Mcal\Wdg\src\Wdg.o
+ .text          0x00000000        0x0 Mcal\Wdg\src\Wdg_PBcfg.o
+ .data          0x00000000        0x0 Mcal\Wdg\src\Wdg_PBcfg.o
+ .bss           0x00000000        0x0 Mcal\Wdg\src\Wdg_PBcfg.o
+ .text          0x00000000        0x0 Mcal\board\etmr_config.o
+ .data          0x00000000        0x0 Mcal\board\etmr_config.o
+ .bss           0x00000000        0x0 Mcal\board\etmr_config.o
+ .text          0x00000000        0x0 Mcal\board\interrupt_config.o
+ .data          0x00000000        0x0 Mcal\board\interrupt_config.o
+ .bss           0x00000000        0x0 Mcal\board\interrupt_config.o
+ .text.INT_SYS_ConfigInit
+                0x00000000        0xc Mcal\board\interrupt_config.o
+ .debug_info    0x00000000       0xb4 Mcal\board\interrupt_config.o
+ .debug_abbrev  0x00000000       0x62 Mcal\board\interrupt_config.o
+ .debug_aranges
+                0x00000000       0x20 Mcal\board\interrupt_config.o
+ .debug_ranges  0x00000000       0x10 Mcal\board\interrupt_config.o
+ .debug_line    0x00000000       0xc2 Mcal\board\interrupt_config.o
+ .debug_str     0x00000000      0x1f0 Mcal\board\interrupt_config.o
+ .comment       0x00000000       0x4a Mcal\board\interrupt_config.o
+ .debug_frame   0x00000000       0x28 Mcal\board\interrupt_config.o
+ .ARM.attributes
+                0x00000000       0x2c Mcal\board\interrupt_config.o
+ .text          0x00000000        0x0 Mcal\board\lptmr_config.o
+ .data          0x00000000        0x0 Mcal\board\lptmr_config.o
+ .bss           0x00000000        0x0 Mcal\board\lptmr_config.o
+ .text          0x00000000        0x0 Mcal\board\ptmr_config.o
+ .data          0x00000000        0x0 Mcal\board\ptmr_config.o
+ .bss           0x00000000        0x0 Mcal\board\ptmr_config.o
+ .text          0x00000000        0x0 Mcal\board\wdg_config.o
+ .data          0x00000000        0x0 Mcal\board\wdg_config.o
+ .bss           0x00000000        0x0 Mcal\board\wdg_config.o
+ .data          0x00000000        0x0 Mcal\platform\devices\YTM32B1LE0\startup\gcc\YTM32B1LE0_startup_gcc.o
+ .bss           0x00000000        0x0 Mcal\platform\devices\YTM32B1LE0\startup\gcc\YTM32B1LE0_startup_gcc.o
+ .text          0x00000000        0x0 Mcal\platform\devices\YTM32B1LE0\startup\system_YTM32B1LE0.o
+ .data          0x00000000        0x0 Mcal\platform\devices\YTM32B1LE0\startup\system_YTM32B1LE0.o
+ .bss           0x00000000        0x0 Mcal\platform\devices\YTM32B1LE0\startup\system_YTM32B1LE0.o
+ .text.SystemCoreClockUpdate
+                0x00000000        0x2 Mcal\platform\devices\YTM32B1LE0\startup\system_YTM32B1LE0.o
+ .text.SystemSoftwareReset
+                0x00000000       0x20 Mcal\platform\devices\YTM32B1LE0\startup\system_YTM32B1LE0.o
+ .text          0x00000000        0x0 Mcal\platform\devices\startup.o
+ .data          0x00000000        0x0 Mcal\platform\devices\startup.o
+ .bss           0x00000000        0x0 Mcal\platform\devices\startup.o
+ .text          0x00000000        0x0 Mcal\platform\drivers\src\adc\adc_driver.o
+ .data          0x00000000        0x0 Mcal\platform\drivers\src\adc\adc_driver.o
+ .bss           0x00000000        0x0 Mcal\platform\drivers\src\adc\adc_driver.o
+ .text.ADC_DRV_InitConverterStruct
+                0x00000000       0x3c Mcal\platform\drivers\src\adc\adc_driver.o
+ .text.ADC_DRV_Enable
+                0x00000000       0x18 Mcal\platform\drivers\src\adc\adc_driver.o
+ .text.ADC_DRV_Disable
+                0x00000000       0x40 Mcal\platform\drivers\src\adc\adc_driver.o
+ .text.ADC_DRV_Reset
+                0x00000000        0x8 Mcal\platform\drivers\src\adc\adc_driver.o
+ .text.ADC_DRV_InitHwCompareStruct
+                0x00000000        0xc Mcal\platform\drivers\src\adc\adc_driver.o
+ .text.ADC_DRV_GetHwCompareConfig
+                0x00000000       0x30 Mcal\platform\drivers\src\adc\adc_driver.o
+ .text.ADC_DRV_InitSequenceStruct
+                0x00000000       0x10 Mcal\platform\drivers\src\adc\adc_driver.o
+ .text.ADC_DRV_GetConverterConfig
+                0x00000000       0x54 Mcal\platform\drivers\src\adc\adc_driver.o
+ .text.ADC_DRV_WaitConvDone
+                0x00000000       0x10 Mcal\platform\drivers\src\adc\adc_driver.o
+ .text.ADC_DRV_WaitSequenceDone
+                0x00000000       0x10 Mcal\platform\drivers\src\adc\adc_driver.o
+ .text.ADC_DRV_GetConvCompleteFlag
+                0x00000000       0x10 Mcal\platform\drivers\src\adc\adc_driver.o
+ .text.ADC_DRV_GetEndOfConversionFlag
+                0x00000000       0x10 Mcal\platform\drivers\src\adc\adc_driver.o
+ .text.ADC_DRV_GetFullOfConversionFlag
+                0x00000000       0x10 Mcal\platform\drivers\src\adc\adc_driver.o
+ .text.ADC_DRV_GetOvrRunOfConversionFlag
+                0x00000000       0x10 Mcal\platform\drivers\src\adc\adc_driver.o
+ .text.ADC_DRV_GetWatchdogFlag
+                0x00000000       0x10 Mcal\platform\drivers\src\adc\adc_driver.o
+ .text.ADC_DRV_ReadSeqtagAndData
+                0x00000000        0xc Mcal\platform\drivers\src\adc\adc_driver.o
+ .text.ADC_DRV_GetInterruptNumber
+                0x00000000        0x4 Mcal\platform\drivers\src\adc\adc_driver.o
+ .text.ADC_DRV_ClearWdFlagCmd
+                0x00000000        0xc Mcal\platform\drivers\src\adc\adc_driver.o
+ .text.ADC_DRV_ClearOvrFlagCmd
+                0x00000000        0xc Mcal\platform\drivers\src\adc\adc_driver.o
+ .text.ADC_DRV_ClearEocFlagCmd
+                0x00000000        0xc Mcal\platform\drivers\src\adc\adc_driver.o
+ .text          0x00000000        0x0 Mcal\platform\drivers\src\clock\YTM32B1Lx\clock_YTM32B1Lx.o
+ .data          0x00000000        0x0 Mcal\platform\drivers\src\clock\YTM32B1Lx\clock_YTM32B1Lx.o
+ .bss           0x00000000        0x0 Mcal\platform\drivers\src\clock\YTM32B1Lx\clock_YTM32B1Lx.o
+ .text.CLOCK_SYS_GetCurrentConfiguration
+                0x00000000        0xc Mcal\platform\drivers\src\clock\YTM32B1Lx\clock_YTM32B1Lx.o
+ .text.CLOCK_SYS_GetErrorCallback
+                0x00000000       0x1c Mcal\platform\drivers\src\clock\YTM32B1Lx\clock_YTM32B1Lx.o
+ .text.CLOCK_SYS_SetConfiguration
+                0x00000000        0x8 Mcal\platform\drivers\src\clock\YTM32B1Lx\clock_YTM32B1Lx.o
+ .text          0x00000000        0x0 Mcal\platform\drivers\src\etmr\etmr_common.o
+ .data          0x00000000        0x0 Mcal\platform\drivers\src\etmr\etmr_common.o
+ .bss           0x00000000        0x0 Mcal\platform\drivers\src\etmr\etmr_common.o
+ .text.eTMR_DRV_Disable
+                0x00000000       0x14 Mcal\platform\drivers\src\etmr\etmr_common.o
+ .text.eTMR_DRV_Deinit
+                0x00000000        0xa Mcal\platform\drivers\src\etmr\etmr_common.o
+ .text.eTMR_DRV_GetDefaultConfig
+                0x00000000       0x38 Mcal\platform\drivers\src\etmr\etmr_common.o
+ .text.eTMR_DRV_SetChnOutMask
+                0x00000000       0x84 Mcal\platform\drivers\src\etmr\etmr_common.o
+ .text.eTMR_DRV_SetCounterMod
+                0x00000000       0x2c Mcal\platform\drivers\src\etmr\etmr_common.o
+ .text.eTMR_DRV_SetSafeState
+                0x00000000       0x20 Mcal\platform\drivers\src\etmr\etmr_common.o
+ .text.eTMR_DRV_EnableInterrupts
+                0x00000000       0x98 Mcal\platform\drivers\src\etmr\etmr_common.o
+ .text.eTMR_DRV_DisableInterrupts
+                0x00000000       0x88 Mcal\platform\drivers\src\etmr\etmr_common.o
+ .text.eTMR_DRV_GetEnabledInterrupts
+                0x00000000       0x50 Mcal\platform\drivers\src\etmr\etmr_common.o
+ .rodata.g_etmrFaultIrqId
+                0x00000000        0x3 Mcal\platform\drivers\src\etmr\etmr_common.o
+ .rodata.g_etmrIrqId
+                0x00000000        0x3 Mcal\platform\drivers\src\etmr\etmr_common.o
+ .text          0x00000000        0x0 Mcal\platform\drivers\src\etmr\etmr_hw_access.o
+ .data          0x00000000        0x0 Mcal\platform\drivers\src\etmr\etmr_hw_access.o
+ .bss           0x00000000        0x0 Mcal\platform\drivers\src\etmr\etmr_hw_access.o
+ .text.eTMR_DRV_GetQuadDecodeDir
+                0x00000000       0x14 Mcal\platform\drivers\src\etmr\etmr_hw_access.o
+ .text.eTMR_DRV_GetQuadDecodeTofFlag
+                0x00000000       0x14 Mcal\platform\drivers\src\etmr\etmr_hw_access.o
+ .text.eTMR_DRV_ClearQuadDecodeTofFlag
+                0x00000000       0x14 Mcal\platform\drivers\src\etmr\etmr_hw_access.o
+ .text.eTMR_DRV_ClearReloadFlag
+                0x00000000       0x14 Mcal\platform\drivers\src\etmr\etmr_hw_access.o
+ .text.eTMR_DRV_ClearFaultFlag
+                0x00000000       0x14 Mcal\platform\drivers\src\etmr\etmr_hw_access.o
+ .text.eTMR_DRV_GetPhaseBStatus
+                0x00000000       0x14 Mcal\platform\drivers\src\etmr\etmr_hw_access.o
+ .text.eTMR_DRV_GetPhaseAStatus
+                0x00000000       0x14 Mcal\platform\drivers\src\etmr\etmr_hw_access.o
+ .text.eTMR_DRV_GetFaultInputStatus
+                0x00000000       0x3c Mcal\platform\drivers\src\etmr\etmr_hw_access.o
+ .text.eTMR_DRV_EnableQuadDecodeTofInt
+                0x00000000       0x24 Mcal\platform\drivers\src\etmr\etmr_hw_access.o
+ .text.eTMR_DRV_DisableQuadDecodeTofInt
+                0x00000000       0x1c Mcal\platform\drivers\src\etmr\etmr_hw_access.o
+ .text.eTMR_DRV_EnableTofInt
+                0x00000000       0x24 Mcal\platform\drivers\src\etmr\etmr_hw_access.o
+ .text.eTMR_DRV_DisableTofInt
+                0x00000000       0x1c Mcal\platform\drivers\src\etmr\etmr_hw_access.o
+ .text.eTMR_DRV_EnableChnInt
+                0x00000000       0x9c Mcal\platform\drivers\src\etmr\etmr_hw_access.o
+ .rodata.eTMR_DRV_EnableChnInt
+                0x00000000       0x20 Mcal\platform\drivers\src\etmr\etmr_hw_access.o
+ .text.eTMR_DRV_DisableChnInt
+                0x00000000       0x8c Mcal\platform\drivers\src\etmr\etmr_hw_access.o
+ .rodata.eTMR_DRV_DisableChnInt
+                0x00000000       0x20 Mcal\platform\drivers\src\etmr\etmr_hw_access.o
+ .text.eTMR_DRV_IsTofIntEnabled
+                0x00000000       0x14 Mcal\platform\drivers\src\etmr\etmr_hw_access.o
+ .text.eTMR_DRV_IsQuadDecodeTofIntEnabled
+                0x00000000       0x14 Mcal\platform\drivers\src\etmr\etmr_hw_access.o
+ .text.eTMR_DRV_IsFaultIntEnabled
+                0x00000000       0x14 Mcal\platform\drivers\src\etmr\etmr_hw_access.o
+ .text.eTMR_DRV_IsChnIntEnabled
+                0x00000000       0x60 Mcal\platform\drivers\src\etmr\etmr_hw_access.o
+ .rodata.eTMR_DRV_IsChnIntEnabled
+                0x00000000       0x20 Mcal\platform\drivers\src\etmr\etmr_hw_access.o
+ .text.eTMR_DRV_GetCntVal
+                0x00000000       0x14 Mcal\platform\drivers\src\etmr\etmr_hw_access.o
+ .text          0x00000000        0x0 Mcal\platform\drivers\src\etmr\etmr_ic_driver.o
+ .data          0x00000000        0x0 Mcal\platform\drivers\src\etmr\etmr_ic_driver.o
+ .bss           0x00000000        0x0 Mcal\platform\drivers\src\etmr\etmr_ic_driver.o
+ .text.eTMR_DRV_InitInputCapture
+                0x00000000      0x170 Mcal\platform\drivers\src\etmr\etmr_ic_driver.o
+ .text.eTMR_DRV_DeinitInputCapture
+                0x00000000       0xbc Mcal\platform\drivers\src\etmr\etmr_ic_driver.o
+ .text.eTMR_DRV_GetInputCaptureMeasurementPulseWidth
+                0x00000000       0x1c Mcal\platform\drivers\src\etmr\etmr_ic_driver.o
+ .text.eTMR_DRV_GetInputCaptureMeasurementPeriod
+                0x00000000       0x1c Mcal\platform\drivers\src\etmr\etmr_ic_driver.o
+ .text.eTMR_DRV_GetInputCaptureCount
+                0x00000000       0x18 Mcal\platform\drivers\src\etmr\etmr_ic_driver.o
+ .text.eTMR_DRV_ClearInputCaptureCount
+                0x00000000       0x18 Mcal\platform\drivers\src\etmr\etmr_ic_driver.o
+ .text.eTMR_DRV_GetInputCaptureFirstDutyLevelPol
+                0x00000000       0x18 Mcal\platform\drivers\src\etmr\etmr_ic_driver.o
+ .text.eTMR_DRV_IsCaptureComplete
+                0x00000000       0x10 Mcal\platform\drivers\src\etmr\etmr_ic_driver.o
+ .text.eTMR_DRV_ClearCaptureComplete
+                0x00000000       0x14 Mcal\platform\drivers\src\etmr\etmr_ic_driver.o
+ .text          0x00000000        0x0 Mcal\platform\drivers\src\etmr\etmr_mc_driver.o
+ .data          0x00000000        0x0 Mcal\platform\drivers\src\etmr\etmr_mc_driver.o
+ .bss           0x00000000        0x0 Mcal\platform\drivers\src\etmr\etmr_mc_driver.o
+ .text.eTMR_DRV_InitCounter
+                0x00000000       0x70 Mcal\platform\drivers\src\etmr\etmr_mc_driver.o
+ .text.eTMR_DRV_CounterStart
+                0x00000000        0xa Mcal\platform\drivers\src\etmr\etmr_mc_driver.o
+ .text.eTMR_DRV_CounterStop
+                0x00000000        0xa Mcal\platform\drivers\src\etmr\etmr_mc_driver.o
+ .text.eTMR_DRV_CounterRead
+                0x00000000       0x10 Mcal\platform\drivers\src\etmr\etmr_mc_driver.o
+ .text.eTMR_MC_DRV_SetDefaultConfig
+                0x00000000        0x8 Mcal\platform\drivers\src\etmr\etmr_mc_driver.o
+ .debug_info    0x00000000      0xb3c Mcal\platform\drivers\src\etmr\etmr_mc_driver.o
+ .debug_abbrev  0x00000000      0x2d9 Mcal\platform\drivers\src\etmr\etmr_mc_driver.o
+ .debug_loc     0x00000000      0x281 Mcal\platform\drivers\src\etmr\etmr_mc_driver.o
+ .debug_aranges
+                0x00000000       0x40 Mcal\platform\drivers\src\etmr\etmr_mc_driver.o
+ .debug_ranges  0x00000000       0x60 Mcal\platform\drivers\src\etmr\etmr_mc_driver.o
+ .debug_line    0x00000000      0x3bb Mcal\platform\drivers\src\etmr\etmr_mc_driver.o
+ .debug_str     0x00000000      0xe50 Mcal\platform\drivers\src\etmr\etmr_mc_driver.o
+ .comment       0x00000000       0x4a Mcal\platform\drivers\src\etmr\etmr_mc_driver.o
+ .debug_frame   0x00000000       0x7c Mcal\platform\drivers\src\etmr\etmr_mc_driver.o
+ .ARM.attributes
+                0x00000000       0x2c Mcal\platform\drivers\src\etmr\etmr_mc_driver.o
+ .text          0x00000000        0x0 Mcal\platform\drivers\src\etmr\etmr_pwm_driver.o
+ .data          0x00000000        0x0 Mcal\platform\drivers\src\etmr\etmr_pwm_driver.o
+ .bss           0x00000000        0x0 Mcal\platform\drivers\src\etmr\etmr_pwm_driver.o
+ .text.eTMR_DRV_DeinitPwm
+                0x00000000       0xbc Mcal\platform\drivers\src\etmr\etmr_pwm_driver.o
+ .text.eTMR_DRV_UpdatePwmChannelValue
+                0x00000000       0x54 Mcal\platform\drivers\src\etmr\etmr_pwm_driver.o
+ .text.eTMR_DRV_UpdatePwmPeriod
+                0x00000000       0xa4 Mcal\platform\drivers\src\etmr\etmr_pwm_driver.o
+ .text.eTMR_DRV_SyncWithSoftTrigger
+                0x00000000       0x2c Mcal\platform\drivers\src\etmr\etmr_pwm_driver.o
+ .text          0x00000000        0x0 Mcal\platform\drivers\src\interrupt\interrupt_manager.o
+ .data          0x00000000        0x0 Mcal\platform\drivers\src\interrupt\interrupt_manager.o
+ .bss           0x00000000        0x0 Mcal\platform\drivers\src\interrupt\interrupt_manager.o
+ .text.INT_SYS_InstallHandler
+                0x00000000       0x40 Mcal\platform\drivers\src\interrupt\interrupt_manager.o
+ .text.INT_SYS_SetPriority
+                0x00000000       0x64 Mcal\platform\drivers\src\interrupt\interrupt_manager.o
+ .text.INT_SYS_GetPriority
+                0x00000000       0x48 Mcal\platform\drivers\src\interrupt\interrupt_manager.o
+ .text.INT_SYS_ClearPending
+                0x00000000       0x1c Mcal\platform\drivers\src\interrupt\interrupt_manager.o
+ .text.INT_SYS_SetPending
+                0x00000000       0x1c Mcal\platform\drivers\src\interrupt\interrupt_manager.o
+ .text.INT_SYS_GetPending
+                0x00000000       0x24 Mcal\platform\drivers\src\interrupt\interrupt_manager.o
+ .text          0x00000000        0x0 Mcal\platform\drivers\src\lptmr\lptmr_driver.o
+ .data          0x00000000        0x0 Mcal\platform\drivers\src\lptmr\lptmr_driver.o
+ .bss           0x00000000        0x0 Mcal\platform\drivers\src\lptmr\lptmr_driver.o
+ .text.lpTMR_DRV_InitConfigStruct
+                0x00000000       0x18 Mcal\platform\drivers\src\lptmr\lptmr_driver.o
+ .text.lpTMR_DRV_Deinit
+                0x00000000       0x18 Mcal\platform\drivers\src\lptmr\lptmr_driver.o
+ .text.lpTMR_DRV_Init
+                0x00000000       0x1c Mcal\platform\drivers\src\lptmr\lptmr_driver.o
+ .text.lpTMR_DRV_GetConfig
+                0x00000000       0x54 Mcal\platform\drivers\src\lptmr\lptmr_driver.o
+ .text.lpTMR_DRV_GetCompareValueByCount
+                0x00000000        0xc Mcal\platform\drivers\src\lptmr\lptmr_driver.o
+ .text.lpTMR_DRV_SetCompareValueByUs
+                0x00000000       0x7c Mcal\platform\drivers\src\lptmr\lptmr_driver.o
+ .text.lpTMR_DRV_GetCompareValueByUs
+                0x00000000       0x98 Mcal\platform\drivers\src\lptmr\lptmr_driver.o
+ .text.lpTMR_DRV_GetCompareFlag
+                0x00000000       0x10 Mcal\platform\drivers\src\lptmr\lptmr_driver.o
+ .text.lpTMR_DRV_IsRunning
+                0x00000000       0x10 Mcal\platform\drivers\src\lptmr\lptmr_driver.o
+ .text.lpTMR_DRV_SetPinConfiguration
+                0x00000000       0x28 Mcal\platform\drivers\src\lptmr\lptmr_driver.o
+ .text          0x00000000        0x0 Mcal\platform\drivers\src\lptmr\lptmr_hw_access.o
+ .data          0x00000000        0x0 Mcal\platform\drivers\src\lptmr\lptmr_hw_access.o
+ .bss           0x00000000        0x0 Mcal\platform\drivers\src\lptmr\lptmr_hw_access.o
+ .text          0x00000000        0x0 Mcal\platform\drivers\src\pins\pins_driver.o
+ .data          0x00000000        0x0 Mcal\platform\drivers\src\pins\pins_driver.o
+ .bss           0x00000000        0x0 Mcal\platform\drivers\src\pins\pins_driver.o
+ .text.PINS_DRV_Init
+                0x00000000       0x1c Mcal\platform\drivers\src\pins\pins_driver.o
+ .text.PINS_DRV_SetPullSel
+                0x00000000       0x3c Mcal\platform\drivers\src\pins\pins_driver.o
+ .text.PINS_DRV_SetMuxModeSel
+                0x00000000        0x8 Mcal\platform\drivers\src\pins\pins_driver.o
+ .text.PINS_DRV_SetPinIntSel
+                0x00000000       0x16 Mcal\platform\drivers\src\pins\pins_driver.o
+ .text.PINS_DRV_GetPinIntSel
+                0x00000000        0xc Mcal\platform\drivers\src\pins\pins_driver.o
+ .text.PINS_DRV_ClearPinIntFlagCmd
+                0x00000000        0x8 Mcal\platform\drivers\src\pins\pins_driver.o
+ .text.PINS_DRV_EnableDigitalFilter
+                0x00000000       0x12 Mcal\platform\drivers\src\pins\pins_driver.o
+ .text.PINS_DRV_DisableDigitalFilter
+                0x00000000       0x14 Mcal\platform\drivers\src\pins\pins_driver.o
+ .text.PINS_DRV_ConfigDigitalFilter
+                0x00000000       0x28 Mcal\platform\drivers\src\pins\pins_driver.o
+ .text.PINS_DRV_GetPortIntFlag
+                0x00000000        0x4 Mcal\platform\drivers\src\pins\pins_driver.o
+ .text.PINS_DRV_ClearPortIntFlagCmd
+                0x00000000        0x8 Mcal\platform\drivers\src\pins\pins_driver.o
+ .text.PINS_DRV_GetPinsDirection
+                0x00000000        0x4 Mcal\platform\drivers\src\pins\pins_driver.o
+ .text.PINS_DRV_SetPinDirection
+                0x00000000       0x12 Mcal\platform\drivers\src\pins\pins_driver.o
+ .text.PINS_DRV_SetPinsDirection
+                0x00000000        0x4 Mcal\platform\drivers\src\pins\pins_driver.o
+ .text.PINS_DRV_SetPortInputDisable
+                0x00000000        0x6 Mcal\platform\drivers\src\pins\pins_driver.o
+ .text.PINS_DRV_GetPortInputDisable
+                0x00000000        0x6 Mcal\platform\drivers\src\pins\pins_driver.o
+ .text.PINS_DRV_WritePin
+                0x00000000       0x12 Mcal\platform\drivers\src\pins\pins_driver.o
+ .text.PINS_DRV_WritePins
+                0x00000000        0x4 Mcal\platform\drivers\src\pins\pins_driver.o
+ .text.PINS_DRV_GetPinsOutput
+                0x00000000        0x4 Mcal\platform\drivers\src\pins\pins_driver.o
+ .text.PINS_DRV_SetPins
+                0x00000000        0x4 Mcal\platform\drivers\src\pins\pins_driver.o
+ .text.PINS_DRV_ClearPins
+                0x00000000        0x4 Mcal\platform\drivers\src\pins\pins_driver.o
+ .text.PINS_DRV_TogglePins
+                0x00000000        0x4 Mcal\platform\drivers\src\pins\pins_driver.o
+ .text.PINS_DRV_ReadPins
+                0x00000000        0x4 Mcal\platform\drivers\src\pins\pins_driver.o
+ .debug_info    0x00000000     0x141e Mcal\platform\drivers\src\pins\pins_driver.o
+ .debug_abbrev  0x00000000      0x35f Mcal\platform\drivers\src\pins\pins_driver.o
+ .debug_loc     0x00000000      0xbcb Mcal\platform\drivers\src\pins\pins_driver.o
+ .debug_aranges
+                0x00000000       0xd0 Mcal\platform\drivers\src\pins\pins_driver.o
+ .debug_ranges  0x00000000       0xd8 Mcal\platform\drivers\src\pins\pins_driver.o
+ .debug_line    0x00000000      0x738 Mcal\platform\drivers\src\pins\pins_driver.o
+ .debug_str     0x00000000     0x1132 Mcal\platform\drivers\src\pins\pins_driver.o
+ .comment       0x00000000       0x4a Mcal\platform\drivers\src\pins\pins_driver.o
+ .debug_frame   0x00000000      0x1b4 Mcal\platform\drivers\src\pins\pins_driver.o
+ .ARM.attributes
+                0x00000000       0x2c Mcal\platform\drivers\src\pins\pins_driver.o
+ .text          0x00000000        0x0 Mcal\platform\drivers\src\pins\pins_port_hw_access.o
+ .data          0x00000000        0x0 Mcal\platform\drivers\src\pins\pins_port_hw_access.o
+ .bss           0x00000000        0x0 Mcal\platform\drivers\src\pins\pins_port_hw_access.o
+ .text.PINS_SetMuxModeSel
+                0x00000000       0x1c Mcal\platform\drivers\src\pins\pins_port_hw_access.o
+ .text          0x00000000        0x0 Mcal\platform\drivers\src\ptmr\ptmr_driver.o
+ .data          0x00000000        0x0 Mcal\platform\drivers\src\ptmr\ptmr_driver.o
+ .bss           0x00000000        0x0 Mcal\platform\drivers\src\ptmr\ptmr_driver.o
+ .text.pTMR_DRV_GetDefaultConfig
+                0x00000000        0x6 Mcal\platform\drivers\src\ptmr\ptmr_driver.o
+ .text.pTMR_DRV_GetDefaultChanConfig
+                0x00000000       0x14 Mcal\platform\drivers\src\ptmr\ptmr_driver.o
+ .text.pTMR_DRV_Deinit
+                0x00000000       0x7c Mcal\platform\drivers\src\ptmr\ptmr_driver.o
+ .text.pTMR_DRV_GetTimerPeriodByUs
+                0x00000000       0x74 Mcal\platform\drivers\src\ptmr\ptmr_driver.o
+ .text.pTMR_DRV_GetTimerPeriodByCount
+                0x00000000       0x10 Mcal\platform\drivers\src\ptmr\ptmr_driver.o
+ .text.pTMR_DRV_GetCurrentTimerUs
+                0x00000000       0x64 Mcal\platform\drivers\src\ptmr\ptmr_driver.o
+ .text          0x00000000        0x0 Mcal\platform\drivers\src\wdg\wdg_driver.o
+ .data          0x00000000        0x0 Mcal\platform\drivers\src\wdg\wdg_driver.o
+ .bss           0x00000000        0x0 Mcal\platform\drivers\src\wdg\wdg_driver.o
+ .text.WDG_DRV_Deinit
+                0x00000000       0x2c Mcal\platform\drivers\src\wdg\wdg_driver.o
+ .text.WDG_DRV_GetConfig
+                0x00000000       0x10 Mcal\platform\drivers\src\wdg\wdg_driver.o
+ .text.WDG_DRV_GetDefaultConfig
+                0x00000000       0x1a Mcal\platform\drivers\src\wdg\wdg_driver.o
+ .text.WDG_DRV_SetInt
+                0x00000000       0x28 Mcal\platform\drivers\src\wdg\wdg_driver.o
+ .text.WDG_DRV_ClearIntFlag
+                0x00000000       0x1c Mcal\platform\drivers\src\wdg\wdg_driver.o
+ .text.WDG_DRV_GetCounter
+                0x00000000        0xc Mcal\platform\drivers\src\wdg\wdg_driver.o
+ .text.WDG_DRV_SetWindow
+                0x00000000       0x48 Mcal\platform\drivers\src\wdg\wdg_driver.o
+ .text.WDG_DRV_SetMode
+                0x00000000       0x68 Mcal\platform\drivers\src\wdg\wdg_driver.o
+ .text          0x00000000        0x0 Mcal\platform\drivers\src\wdg\wdg_hw_access.o
+ .data          0x00000000        0x0 Mcal\platform\drivers\src\wdg\wdg_hw_access.o
+ .bss           0x00000000        0x0 Mcal\platform\drivers\src\wdg\wdg_hw_access.o
+ .text.WDG_Deinit
+                0x00000000       0x34 Mcal\platform\drivers\src\wdg\wdg_hw_access.o
+ .text.WDG_SetInt
+                0x00000000       0x24 Mcal\platform\drivers\src\wdg\wdg_hw_access.o
+ .text.WDG_GetConfig
+                0x00000000       0x3a Mcal\platform\drivers\src\wdg\wdg_hw_access.o
+ .data          0x00000000        0x0 d:/yuntuide/tools/bin/../lib/gcc/arm-none-eabi/10.3.1/thumb/v6-m/nofp\libgcc.a(_udivsi3.o)
+ .bss           0x00000000        0x0 d:/yuntuide/tools/bin/../lib/gcc/arm-none-eabi/10.3.1/thumb/v6-m/nofp\libgcc.a(_udivsi3.o)
+ .data          0x00000000        0x0 d:/yuntuide/tools/bin/../lib/gcc/arm-none-eabi/10.3.1/thumb/v6-m/nofp\libgcc.a(_divsi3.o)
+ .bss           0x00000000        0x0 d:/yuntuide/tools/bin/../lib/gcc/arm-none-eabi/10.3.1/thumb/v6-m/nofp\libgcc.a(_divsi3.o)
+ .data          0x00000000        0x0 d:/yuntuide/tools/bin/../lib/gcc/arm-none-eabi/10.3.1/thumb/v6-m/nofp\libgcc.a(_dvmd_tls.o)
+ .bss           0x00000000        0x0 d:/yuntuide/tools/bin/../lib/gcc/arm-none-eabi/10.3.1/thumb/v6-m/nofp\libgcc.a(_dvmd_tls.o)
+ .data          0x00000000        0x0 d:/yuntuide/tools/bin/../lib/gcc/arm-none-eabi/10.3.1/thumb/v6-m/nofp\libgcc.a(_aeabi_uldivmod.o)
+ .bss           0x00000000        0x0 d:/yuntuide/tools/bin/../lib/gcc/arm-none-eabi/10.3.1/thumb/v6-m/nofp\libgcc.a(_aeabi_uldivmod.o)
+ .data          0x00000000        0x0 d:/yuntuide/tools/bin/../lib/gcc/arm-none-eabi/10.3.1/thumb/v6-m/nofp\libgcc.a(_muldi3.o)
+ .bss           0x00000000        0x0 d:/yuntuide/tools/bin/../lib/gcc/arm-none-eabi/10.3.1/thumb/v6-m/nofp\libgcc.a(_muldi3.o)
+ .data          0x00000000        0x0 d:/yuntuide/tools/bin/../lib/gcc/arm-none-eabi/10.3.1/thumb/v6-m/nofp\libgcc.a(_udivmoddi4.o)
+ .bss           0x00000000        0x0 d:/yuntuide/tools/bin/../lib/gcc/arm-none-eabi/10.3.1/thumb/v6-m/nofp\libgcc.a(_udivmoddi4.o)
+ .ARM.extab     0x00000000        0x0 d:/yuntuide/tools/bin/../lib/gcc/arm-none-eabi/10.3.1/thumb/v6-m/nofp\libgcc.a(_udivmoddi4.o)
+ .data          0x00000000        0x0 d:/yuntuide/tools/bin/../lib/gcc/arm-none-eabi/10.3.1/thumb/v6-m/nofp\libgcc.a(_clzdi2.o)
+ .bss           0x00000000        0x0 d:/yuntuide/tools/bin/../lib/gcc/arm-none-eabi/10.3.1/thumb/v6-m/nofp\libgcc.a(_clzdi2.o)
+ .data          0x00000000        0x0 d:/yuntuide/tools/bin/../lib/gcc/arm-none-eabi/10.3.1/thumb/v6-m/nofp\libgcc.a(_clzsi2.o)
+ .bss           0x00000000        0x0 d:/yuntuide/tools/bin/../lib/gcc/arm-none-eabi/10.3.1/thumb/v6-m/nofp\libgcc.a(_clzsi2.o)
+ .text          0x00000000        0x0 d:/yuntuide/tools/bin/../lib/gcc/arm-none-eabi/10.3.1/../../../../arm-none-eabi/lib/thumb/v6-m/nofp\libg.a(lib_a-exit.o)
+ .data          0x00000000        0x0 d:/yuntuide/tools/bin/../lib/gcc/arm-none-eabi/10.3.1/../../../../arm-none-eabi/lib/thumb/v6-m/nofp\libg.a(lib_a-exit.o)
+ .bss           0x00000000        0x0 d:/yuntuide/tools/bin/../lib/gcc/arm-none-eabi/10.3.1/../../../../arm-none-eabi/lib/thumb/v6-m/nofp\libg.a(lib_a-exit.o)
+ .text.exit     0x00000000       0x20 d:/yuntuide/tools/bin/../lib/gcc/arm-none-eabi/10.3.1/../../../../arm-none-eabi/lib/thumb/v6-m/nofp\libg.a(lib_a-exit.o)
+ .debug_frame   0x00000000       0x28 d:/yuntuide/tools/bin/../lib/gcc/arm-none-eabi/10.3.1/../../../../arm-none-eabi/lib/thumb/v6-m/nofp\libg.a(lib_a-exit.o)
+ .ARM.attributes
+                0x00000000       0x2c d:/yuntuide/tools/bin/../lib/gcc/arm-none-eabi/10.3.1/../../../../arm-none-eabi/lib/thumb/v6-m/nofp\libg.a(lib_a-exit.o)
+ .text          0x00000000        0x0 d:/yuntuide/tools/bin/../lib/gcc/arm-none-eabi/10.3.1/../../../../arm-none-eabi/lib/thumb/v6-m/nofp\libg.a(lib_a-impure.o)
+ .data          0x00000000        0x0 d:/yuntuide/tools/bin/../lib/gcc/arm-none-eabi/10.3.1/../../../../arm-none-eabi/lib/thumb/v6-m/nofp\libg.a(lib_a-impure.o)
+ .bss           0x00000000        0x0 d:/yuntuide/tools/bin/../lib/gcc/arm-none-eabi/10.3.1/../../../../arm-none-eabi/lib/thumb/v6-m/nofp\libg.a(lib_a-impure.o)
+ .data._impure_ptr
+                0x00000000        0x4 d:/yuntuide/tools/bin/../lib/gcc/arm-none-eabi/10.3.1/../../../../arm-none-eabi/lib/thumb/v6-m/nofp\libg.a(lib_a-impure.o)
+ .text          0x00000000        0x0 d:/yuntuide/tools/bin/../lib/gcc/arm-none-eabi/10.3.1/../../../../arm-none-eabi/lib/thumb/v6-m/nofp\libg.a(lib_a-init.o)
+ .data          0x00000000        0x0 d:/yuntuide/tools/bin/../lib/gcc/arm-none-eabi/10.3.1/../../../../arm-none-eabi/lib/thumb/v6-m/nofp\libg.a(lib_a-init.o)
+ .bss           0x00000000        0x0 d:/yuntuide/tools/bin/../lib/gcc/arm-none-eabi/10.3.1/../../../../arm-none-eabi/lib/thumb/v6-m/nofp\libg.a(lib_a-init.o)
+ .text.__libc_init_array
+                0x00000000       0x44 d:/yuntuide/tools/bin/../lib/gcc/arm-none-eabi/10.3.1/../../../../arm-none-eabi/lib/thumb/v6-m/nofp\libg.a(lib_a-init.o)
+ .debug_frame   0x00000000       0x2c d:/yuntuide/tools/bin/../lib/gcc/arm-none-eabi/10.3.1/../../../../arm-none-eabi/lib/thumb/v6-m/nofp\libg.a(lib_a-init.o)
+ .ARM.attributes
+                0x00000000       0x2c d:/yuntuide/tools/bin/../lib/gcc/arm-none-eabi/10.3.1/../../../../arm-none-eabi/lib/thumb/v6-m/nofp\libg.a(lib_a-init.o)
+ .text          0x00000000        0x0 d:/yuntuide/tools/bin/../lib/gcc/arm-none-eabi/10.3.1/../../../../arm-none-eabi/lib/thumb/v6-m/nofp\libg.a(lib_a-memset.o)
+ .data          0x00000000        0x0 d:/yuntuide/tools/bin/../lib/gcc/arm-none-eabi/10.3.1/../../../../arm-none-eabi/lib/thumb/v6-m/nofp\libg.a(lib_a-memset.o)
+ .bss           0x00000000        0x0 d:/yuntuide/tools/bin/../lib/gcc/arm-none-eabi/10.3.1/../../../../arm-none-eabi/lib/thumb/v6-m/nofp\libg.a(lib_a-memset.o)
+ .text          0x00000000        0x0 d:/yuntuide/tools/bin/../lib/gcc/arm-none-eabi/10.3.1/../../../../arm-none-eabi/lib/thumb/v6-m/nofp\libg.a(lib_a-__call_atexit.o)
+ .data          0x00000000        0x0 d:/yuntuide/tools/bin/../lib/gcc/arm-none-eabi/10.3.1/../../../../arm-none-eabi/lib/thumb/v6-m/nofp\libg.a(lib_a-__call_atexit.o)
+ .bss           0x00000000        0x0 d:/yuntuide/tools/bin/../lib/gcc/arm-none-eabi/10.3.1/../../../../arm-none-eabi/lib/thumb/v6-m/nofp\libg.a(lib_a-__call_atexit.o)
+ .text.__call_exitprocs
+                0x00000000       0xf8 d:/yuntuide/tools/bin/../lib/gcc/arm-none-eabi/10.3.1/../../../../arm-none-eabi/lib/thumb/v6-m/nofp\libg.a(lib_a-__call_atexit.o)
+ .text          0x00000000        0x0 d:/yuntuide/tools/bin/../lib/gcc/arm-none-eabi/10.3.1/../../../../arm-none-eabi/lib/thumb/v6-m/nofp\libg.a(lib_a-atexit.o)
+ .data          0x00000000        0x0 d:/yuntuide/tools/bin/../lib/gcc/arm-none-eabi/10.3.1/../../../../arm-none-eabi/lib/thumb/v6-m/nofp\libg.a(lib_a-atexit.o)
+ .bss           0x00000000        0x0 d:/yuntuide/tools/bin/../lib/gcc/arm-none-eabi/10.3.1/../../../../arm-none-eabi/lib/thumb/v6-m/nofp\libg.a(lib_a-atexit.o)
+ .text          0x00000000        0x0 d:/yuntuide/tools/bin/../lib/gcc/arm-none-eabi/10.3.1/../../../../arm-none-eabi/lib/thumb/v6-m/nofp\libg.a(lib_a-fini.o)
+ .data          0x00000000        0x0 d:/yuntuide/tools/bin/../lib/gcc/arm-none-eabi/10.3.1/../../../../arm-none-eabi/lib/thumb/v6-m/nofp\libg.a(lib_a-fini.o)
+ .bss           0x00000000        0x0 d:/yuntuide/tools/bin/../lib/gcc/arm-none-eabi/10.3.1/../../../../arm-none-eabi/lib/thumb/v6-m/nofp\libg.a(lib_a-fini.o)
+ .text          0x00000000        0x0 d:/yuntuide/tools/bin/../lib/gcc/arm-none-eabi/10.3.1/../../../../arm-none-eabi/lib/thumb/v6-m/nofp\libg.a(lib_a-lock.o)
+ .data          0x00000000        0x0 d:/yuntuide/tools/bin/../lib/gcc/arm-none-eabi/10.3.1/../../../../arm-none-eabi/lib/thumb/v6-m/nofp\libg.a(lib_a-lock.o)
+ .bss           0x00000000        0x0 d:/yuntuide/tools/bin/../lib/gcc/arm-none-eabi/10.3.1/../../../../arm-none-eabi/lib/thumb/v6-m/nofp\libg.a(lib_a-lock.o)
+ .text.__retarget_lock_init
+                0x00000000        0x4 d:/yuntuide/tools/bin/../lib/gcc/arm-none-eabi/10.3.1/../../../../arm-none-eabi/lib/thumb/v6-m/nofp\libg.a(lib_a-lock.o)
+ .text.__retarget_lock_init_recursive
+                0x00000000        0x4 d:/yuntuide/tools/bin/../lib/gcc/arm-none-eabi/10.3.1/../../../../arm-none-eabi/lib/thumb/v6-m/nofp\libg.a(lib_a-lock.o)
+ .text.__retarget_lock_close
+                0x00000000        0x4 d:/yuntuide/tools/bin/../lib/gcc/arm-none-eabi/10.3.1/../../../../arm-none-eabi/lib/thumb/v6-m/nofp\libg.a(lib_a-lock.o)
+ .text.__retarget_lock_close_recursive
+                0x00000000        0x4 d:/yuntuide/tools/bin/../lib/gcc/arm-none-eabi/10.3.1/../../../../arm-none-eabi/lib/thumb/v6-m/nofp\libg.a(lib_a-lock.o)
+ .text.__retarget_lock_acquire
+                0x00000000        0x4 d:/yuntuide/tools/bin/../lib/gcc/arm-none-eabi/10.3.1/../../../../arm-none-eabi/lib/thumb/v6-m/nofp\libg.a(lib_a-lock.o)
+ .text.__retarget_lock_try_acquire
+                0x00000000        0x4 d:/yuntuide/tools/bin/../lib/gcc/arm-none-eabi/10.3.1/../../../../arm-none-eabi/lib/thumb/v6-m/nofp\libg.a(lib_a-lock.o)
+ .text.__retarget_lock_try_acquire_recursive
+                0x00000000        0x4 d:/yuntuide/tools/bin/../lib/gcc/arm-none-eabi/10.3.1/../../../../arm-none-eabi/lib/thumb/v6-m/nofp\libg.a(lib_a-lock.o)
+ .text.__retarget_lock_release
+                0x00000000        0x4 d:/yuntuide/tools/bin/../lib/gcc/arm-none-eabi/10.3.1/../../../../arm-none-eabi/lib/thumb/v6-m/nofp\libg.a(lib_a-lock.o)
+ .bss.__lock___arc4random_mutex
+                0x00000000        0x1 d:/yuntuide/tools/bin/../lib/gcc/arm-none-eabi/10.3.1/../../../../arm-none-eabi/lib/thumb/v6-m/nofp\libg.a(lib_a-lock.o)
+ .bss.__lock___at_quick_exit_mutex
+                0x00000000        0x1 d:/yuntuide/tools/bin/../lib/gcc/arm-none-eabi/10.3.1/../../../../arm-none-eabi/lib/thumb/v6-m/nofp\libg.a(lib_a-lock.o)
+ .bss.__lock___dd_hash_mutex
+                0x00000000        0x1 d:/yuntuide/tools/bin/../lib/gcc/arm-none-eabi/10.3.1/../../../../arm-none-eabi/lib/thumb/v6-m/nofp\libg.a(lib_a-lock.o)
+ .bss.__lock___env_recursive_mutex
+                0x00000000        0x1 d:/yuntuide/tools/bin/../lib/gcc/arm-none-eabi/10.3.1/../../../../arm-none-eabi/lib/thumb/v6-m/nofp\libg.a(lib_a-lock.o)
+ .bss.__lock___malloc_recursive_mutex
+                0x00000000        0x1 d:/yuntuide/tools/bin/../lib/gcc/arm-none-eabi/10.3.1/../../../../arm-none-eabi/lib/thumb/v6-m/nofp\libg.a(lib_a-lock.o)
+ .bss.__lock___sfp_recursive_mutex
+                0x00000000        0x1 d:/yuntuide/tools/bin/../lib/gcc/arm-none-eabi/10.3.1/../../../../arm-none-eabi/lib/thumb/v6-m/nofp\libg.a(lib_a-lock.o)
+ .bss.__lock___sinit_recursive_mutex
+                0x00000000        0x1 d:/yuntuide/tools/bin/../lib/gcc/arm-none-eabi/10.3.1/../../../../arm-none-eabi/lib/thumb/v6-m/nofp\libg.a(lib_a-lock.o)
+ .bss.__lock___tz_mutex
+                0x00000000        0x1 d:/yuntuide/tools/bin/../lib/gcc/arm-none-eabi/10.3.1/../../../../arm-none-eabi/lib/thumb/v6-m/nofp\libg.a(lib_a-lock.o)
+ .text          0x00000000        0x0 d:/yuntuide/tools/bin/../lib/gcc/arm-none-eabi/10.3.1/../../../../arm-none-eabi/lib/thumb/v6-m/nofp\libg.a(lib_a-__atexit.o)
+ .data          0x00000000        0x0 d:/yuntuide/tools/bin/../lib/gcc/arm-none-eabi/10.3.1/../../../../arm-none-eabi/lib/thumb/v6-m/nofp\libg.a(lib_a-__atexit.o)
+ .bss           0x00000000        0x0 d:/yuntuide/tools/bin/../lib/gcc/arm-none-eabi/10.3.1/../../../../arm-none-eabi/lib/thumb/v6-m/nofp\libg.a(lib_a-__atexit.o)
+ .text          0x00000000        0x0 d:/yuntuide/tools/bin/../lib/gcc/arm-none-eabi/10.3.1/thumb/v6-m/nofp/crtend.o
+ .data          0x00000000        0x0 d:/yuntuide/tools/bin/../lib/gcc/arm-none-eabi/10.3.1/thumb/v6-m/nofp/crtend.o
+ .bss           0x00000000        0x0 d:/yuntuide/tools/bin/../lib/gcc/arm-none-eabi/10.3.1/thumb/v6-m/nofp/crtend.o
+ .rodata        0x00000000       0x24 d:/yuntuide/tools/bin/../lib/gcc/arm-none-eabi/10.3.1/thumb/v6-m/nofp/crtend.o
+ .eh_frame      0x00000000        0x4 d:/yuntuide/tools/bin/../lib/gcc/arm-none-eabi/10.3.1/thumb/v6-m/nofp/crtend.o
+ .ARM.attributes
+                0x00000000       0x2c d:/yuntuide/tools/bin/../lib/gcc/arm-none-eabi/10.3.1/thumb/v6-m/nofp/crtend.o
+ .text          0x00000000        0x0 d:/yuntuide/tools/bin/../lib/gcc/arm-none-eabi/10.3.1/thumb/v6-m/nofp/crtn.o
+ .data          0x00000000        0x0 d:/yuntuide/tools/bin/../lib/gcc/arm-none-eabi/10.3.1/thumb/v6-m/nofp/crtn.o
+ .bss           0x00000000        0x0 d:/yuntuide/tools/bin/../lib/gcc/arm-none-eabi/10.3.1/thumb/v6-m/nofp/crtn.o
+ .init          0x00000000        0x8 d:/yuntuide/tools/bin/../lib/gcc/arm-none-eabi/10.3.1/thumb/v6-m/nofp/crtn.o
+ .fini          0x00000000        0x8 d:/yuntuide/tools/bin/../lib/gcc/arm-none-eabi/10.3.1/thumb/v6-m/nofp/crtn.o
+ .ARM.attributes
+                0x00000000       0x1e d:/yuntuide/tools/bin/../lib/gcc/arm-none-eabi/10.3.1/thumb/v6-m/nofp/crtn.o
+
+Memory Configuration
+
+Name             Origin             Length             Attributes
+m_interrupts     0x00000000         0x000000c0         xr
+m_text           0x000000c0         0x0001ff40         xr
+m_custom         0x20000000         0x00000000         rw
+m_data           0x20000000         0x00004000         rw
+*default*        0x00000000         0xffffffff
+
+Linker script and memory map
+
+LOAD d:/yuntuide/tools/bin/../lib/gcc/arm-none-eabi/10.3.1/thumb/v6-m/nofp/crti.o
+LOAD d:/yuntuide/tools/bin/../lib/gcc/arm-none-eabi/10.3.1/thumb/v6-m/nofp/crtbegin.o
+LOAD d:/yuntuide/tools/bin/../lib/gcc/arm-none-eabi/10.3.1/../../../../arm-none-eabi/lib/thumb/v6-m/nofp/crt0.o
+LOAD App\Diag\Diag.o
+LOAD App\LightControl\LightControl.o
+LOAD App\PwrM\PwrM.o
+LOAD App\TherDerate\TherDerate.o
+LOAD App\main.o
+LOAD Ecu\EcuM\EcuM.o
+LOAD Ecu\IoHwAb\src\IoHwAb.o
+LOAD Ecu\IoHwAb\src\IoHwAb_InPut.o
+LOAD Ecu\IoHwAb\src\IoHwAb_OutPut.o
+LOAD Ecu\IoHwAb\src\IoHwAb_Temp.o
+LOAD Ecu\IoHwAb\src\IoHwAb_Voltage.o
+LOAD Ecu\Tm\Tm.o
+LOAD Mcal\Adc\Source\Adc.o
+LOAD Mcal\Adc\Source\Adc_Lld.o
+LOAD Mcal\Adc\Source\Adc_PBcfg.o
+LOAD Mcal\Dio\src\Dio.o
+LOAD Mcal\Gpt\src\Gpt.o
+LOAD Mcal\Gpt\src\Gpt_Lld_Lptmr.o
+LOAD Mcal\Gpt\src\Gpt_Lld_Ptmr.o
+LOAD Mcal\Gpt\src\Gpt_Mld.o
+LOAD Mcal\Gpt\src\Gpt_PBcfg.o
+LOAD Mcal\Mcu\src\Mcu.o
+LOAD Mcal\Mcu\src\Mcu_PBcfg.o
+LOAD Mcal\Port\src\Port.o
+LOAD Mcal\Port\src\Port_PBcfg.o
+LOAD Mcal\Pwm\src\Pwm.o
+LOAD Mcal\Pwm\src\Pwm_Mld.o
+LOAD Mcal\Pwm\src\Pwm_PBcfg.o
+LOAD Mcal\Wdg\src\Wdg.o
+LOAD Mcal\Wdg\src\Wdg_PBcfg.o
+LOAD Mcal\board\etmr_config.o
+LOAD Mcal\board\interrupt_config.o
+LOAD Mcal\board\lptmr_config.o
+LOAD Mcal\board\ptmr_config.o
+LOAD Mcal\board\wdg_config.o
+LOAD Mcal\platform\devices\YTM32B1LE0\startup\gcc\YTM32B1LE0_startup_gcc.o
+LOAD Mcal\platform\devices\YTM32B1LE0\startup\system_YTM32B1LE0.o
+LOAD Mcal\platform\devices\startup.o
+LOAD Mcal\platform\drivers\src\adc\adc_driver.o
+LOAD Mcal\platform\drivers\src\clock\YTM32B1Lx\clock_YTM32B1Lx.o
+LOAD Mcal\platform\drivers\src\etmr\etmr_common.o
+LOAD Mcal\platform\drivers\src\etmr\etmr_hw_access.o
+LOAD Mcal\platform\drivers\src\etmr\etmr_ic_driver.o
+LOAD Mcal\platform\drivers\src\etmr\etmr_mc_driver.o
+LOAD Mcal\platform\drivers\src\etmr\etmr_pwm_driver.o
+LOAD Mcal\platform\drivers\src\interrupt\interrupt_manager.o
+LOAD Mcal\platform\drivers\src\lptmr\lptmr_driver.o
+LOAD Mcal\platform\drivers\src\lptmr\lptmr_hw_access.o
+LOAD Mcal\platform\drivers\src\pins\pins_driver.o
+LOAD Mcal\platform\drivers\src\pins\pins_port_hw_access.o
+LOAD Mcal\platform\drivers\src\ptmr\ptmr_driver.o
+LOAD Mcal\platform\drivers\src\wdg\wdg_driver.o
+LOAD Mcal\platform\drivers\src\wdg\wdg_hw_access.o
+START GROUP
+LOAD d:/yuntuide/tools/bin/../lib/gcc/arm-none-eabi/10.3.1/thumb/v6-m/nofp\libgcc.a
+LOAD d:/yuntuide/tools/bin/../lib/gcc/arm-none-eabi/10.3.1/../../../../arm-none-eabi/lib/thumb/v6-m/nofp\libg.a
+LOAD d:/yuntuide/tools/bin/../lib/gcc/arm-none-eabi/10.3.1/../../../../arm-none-eabi/lib/thumb/v6-m/nofp\libc.a
+END GROUP
+LOAD d:/yuntuide/tools/bin/../lib/gcc/arm-none-eabi/10.3.1/thumb/v6-m/nofp/crtend.o
+LOAD d:/yuntuide/tools/bin/../lib/gcc/arm-none-eabi/10.3.1/thumb/v6-m/nofp/crtn.o
+                0x00000000                HEAP_SIZE = DEFINED (__heap_size__)?__heap_size__:0x0
+                0x00000800                STACK_SIZE = DEFINED (__stack_size__)?__stack_size__:0x800
+                0x000000c0                M_VECTOR_RAM_SIZE = DEFINED (__flash_vector_table__)?0x0:0xc0
+
+.interrupts     0x00000000       0xc0
+                0x00000000                __VECTOR_TABLE = .
+                0x00000000                __interrupts_start__ = .
+                0x00000000                . = ALIGN (0x4)
+ *(.isr_vector)
+ .isr_vector    0x00000000       0xc0 Mcal\platform\devices\YTM32B1LE0\startup\gcc\YTM32B1LE0_startup_gcc.o
+                0x00000000                __isr_vector
+                0x000000c0                __interrupts_end__ = .
+                0x000000c0                . = ALIGN (0x4)
+
+.text           0x000000c0     0x4cbc
+                0x000000c0                . = ALIGN (0x4)
+ *(.text)
+ .text          0x000000c0       0x48 d:/yuntuide/tools/bin/../lib/gcc/arm-none-eabi/10.3.1/thumb/v6-m/nofp/crtbegin.o
+ .text          0x00000108       0x60 Mcal\platform\devices\YTM32B1LE0\startup\gcc\YTM32B1LE0_startup_gcc.o
+                0x00000108                Reset_Handler
+                0x00000164                Reserved0_Handler
+                0x00000164                I2C0_IRQHandler
+                0x00000164                HardFault_Handler
+                0x00000164                SysTick_Handler
+                0x00000164                PCU_CMU_IRQHandler
+                0x00000164                PendSV_Handler
+                0x00000164                NMI_Handler
+                0x00000164                I2C1_IRQHandler
+                0x00000164                UART1_IRQHandler
+                0x00000164                DMA2_IRQHandler
+                0x00000164                Reserved7_Handler
+                0x00000164                Reserved1_Handler
+                0x00000164                UART0_IRQHandler
+                0x00000164                ADC0_IRQHandler
+                0x00000164                WDG_IRQHandler
+                0x00000164                SPI1_IRQHandler
+                0x00000164                DefaultISR
+                0x00000164                CAN0_ORed_16_31_MB_IRQHandler
+                0x00000164                Reserved2_Handler
+                0x00000164                eTMR0_FAULT_IRQHandler
+                0x00000164                RTC_IRQHandler
+                0x00000164                GPIO_IRQHandler
+                0x00000164                CAN0_ORed_Err_Wakeup_IRQHandler
+                0x00000164                UART2_IRQHandler
+                0x00000164                Reserved8_Handler
+                0x00000164                EMU_IRQHandler
+                0x00000164                Reserved9_IRQHandler
+                0x00000164                EFM_IRQHandler
+                0x00000164                SPI2_IRQHandler
+                0x00000164                ACMP0_IRQHandler
+                0x00000164                SVC_Handler
+                0x00000164                DMA3_IRQHandler
+                0x00000164                DMA0_IRQHandler
+                0x00000164                eTMR0_OVERFLOW_IRQHandler
+                0x00000164                Reserved4_Handler
+                0x00000164                Reserved3_Handler
+                0x00000164                DMA_Error_IRQHandler
+                0x00000164                SPI0_IRQHandler
+                0x00000164                CAN0_ORed_0_15_MB_IRQHandler
+                0x00000164                Reserved6_Handler
+                0x00000164                Reserved5_Handler
+                0x00000164                DMA1_IRQHandler
+ .text          0x00000168      0x114 d:/yuntuide/tools/bin/../lib/gcc/arm-none-eabi/10.3.1/thumb/v6-m/nofp\libgcc.a(_udivsi3.o)
+                0x00000168                __aeabi_uidiv
+                0x00000168                __udivsi3
+                0x00000274                __aeabi_uidivmod
+ .text          0x0000027c      0x1d4 d:/yuntuide/tools/bin/../lib/gcc/arm-none-eabi/10.3.1/thumb/v6-m/nofp\libgcc.a(_divsi3.o)
+                0x0000027c                __divsi3
+                0x0000027c                __aeabi_idiv
+                0x00000448                __aeabi_idivmod
+ .text          0x00000450        0x4 d:/yuntuide/tools/bin/../lib/gcc/arm-none-eabi/10.3.1/thumb/v6-m/nofp\libgcc.a(_dvmd_tls.o)
+                0x00000450                __aeabi_idiv0
+                0x00000450                __aeabi_ldiv0
+ .text          0x00000454       0x40 d:/yuntuide/tools/bin/../lib/gcc/arm-none-eabi/10.3.1/thumb/v6-m/nofp\libgcc.a(_aeabi_uldivmod.o)
+                0x00000454                __aeabi_uldivmod
+ .text          0x00000494       0x5c d:/yuntuide/tools/bin/../lib/gcc/arm-none-eabi/10.3.1/thumb/v6-m/nofp\libgcc.a(_muldi3.o)
+                0x00000494                __muldi3
+                0x00000494                __aeabi_lmul
+ .text          0x000004f0      0x198 d:/yuntuide/tools/bin/../lib/gcc/arm-none-eabi/10.3.1/thumb/v6-m/nofp\libgcc.a(_udivmoddi4.o)
+                0x000004f0                __udivmoddi4
+ .text          0x00000688       0x18 d:/yuntuide/tools/bin/../lib/gcc/arm-none-eabi/10.3.1/thumb/v6-m/nofp\libgcc.a(_clzdi2.o)
+                0x00000688                __clzdi2
+ .text          0x000006a0       0x3c d:/yuntuide/tools/bin/../lib/gcc/arm-none-eabi/10.3.1/thumb/v6-m/nofp\libgcc.a(_clzsi2.o)
+                0x000006a0                __clzsi2
+ *(.text*)
+ .text.Diag_Init
+                0x000006dc       0x1c App\Diag\Diag.o
+                0x000006dc                Diag_Init
+ .text.DiagManage_Task
+                0x000006f8       0x5c App\Diag\Diag.o
+                0x000006f8                DiagManage_Task
+ .text.Diag_GetStatus
+                0x00000754       0x1c App\Diag\Diag.o
+                0x00000754                Diag_GetStatus
+ .text.LigFunc_Init
+                0x00000770       0x28 App\LightControl\LightControl.o
+                0x00000770                LigFunc_Init
+ .text.LigFunc_Task
+                0x00000798      0x14c App\LightControl\LightControl.o
+                0x00000798                LigFunc_Task
+ .text.PwrM_Init
+                0x000008e4       0x74 App\PwrM\PwrM.o
+                0x000008e4                PwrM_Init
+ .text.PwrM_GetVoltageStatus
+                0x00000958       0x20 App\PwrM\PwrM.o
+                0x00000958                PwrM_GetVoltageStatus
+ .text.PwrManage_Task
+                0x00000978      0x120 App\PwrM\PwrM.o
+                0x00000978                PwrManage_Task
+ .text.ThDeraM_Init
+                0x00000a98       0x2c App\TherDerate\TherDerate.o
+                0x00000a98                ThDeraM_Init
+ .text.TherDeraM_GetStatus
+                0x00000ac4       0x18 App\TherDerate\TherDerate.o
+                0x00000ac4                TherDeraM_GetStatus
+ .text.TherManage_Task
+                0x00000adc      0x164 App\TherDerate\TherDerate.o
+                0x00000adc                TherManage_Task
+ .text.main     0x00000c40       0x2c App\main.o
+                0x00000c40                main
+ .text.EcuM_Init
+                0x00000c6c       0x68 Ecu\EcuM\EcuM.o
+                0x00000c6c                EcuM_Init
+ .text.EcuM_MainFunction
+                0x00000cd4       0x2c Ecu\EcuM\EcuM.o
+                0x00000cd4                EcuM_MainFunction
+ .text.Gpt_Notification_Channel_0
+                0x00000d00       0x18 Ecu\IoHwAb\src\IoHwAb.o
+                0x00000d00                Gpt_Notification_Channel_0
+ .text.IoHwAb_Get_AverageVal
+                0x00000d18       0x5a Ecu\IoHwAb\src\IoHwAb.o
+                0x00000d18                IoHwAb_Get_AverageVal
+ *fill*         0x00000d72        0x2 
+ .text.IoHwAb_Init
+                0x00000d74       0x50 Ecu\IoHwAb\src\IoHwAb.o
+                0x00000d74                IoHwAb_Init
+ .text.IoHwAb_MainFunction
+                0x00000dc4       0xac Ecu\IoHwAb\src\IoHwAb.o
+                0x00000dc4                IoHwAb_MainFunction
+ .text.IoHwAb_WriteOutput
+                0x00000e70        0x8 Ecu\IoHwAb\src\IoHwAb.o
+                0x00000e70                IoHwAb_WriteOutput
+ .text.IoHwAb_ReadInput
+                0x00000e78        0x8 Ecu\IoHwAb\src\IoHwAb.o
+                0x00000e78                IoHwAb_ReadInput
+ .text.IoHwAb_ReadVoltage
+                0x00000e80        0x8 Ecu\IoHwAb\src\IoHwAb.o
+                0x00000e80                IoHwAb_ReadVoltage
+ .text.IoHwAb_ReadTemperature
+                0x00000e88        0x8 Ecu\IoHwAb\src\IoHwAb.o
+                0x00000e88                IoHwAb_ReadTemperature
+ .text.IoHwAb_InputInit
+                0x00000e90       0x28 Ecu\IoHwAb\src\IoHwAb_InPut.o
+                0x00000e90                IoHwAb_InputInit
+ .text.IoHwAb_IoScan
+                0x00000eb8       0x48 Ecu\IoHwAb\src\IoHwAb_InPut.o
+                0x00000eb8                IoHwAb_IoScan
+ .text.IoHwAb_LevelDataSave
+                0x00000f00       0x30 Ecu\IoHwAb\src\IoHwAb_InPut.o
+                0x00000f00                IoHwAb_LevelDataSave
+ .text.IoHwAb_LevelHandle
+                0x00000f30       0xac Ecu\IoHwAb\src\IoHwAb_InPut.o
+                0x00000f30                IoHwAb_LevelHandle
+ .text.IoHwAb_InputGetState
+                0x00000fdc       0x1c Ecu\IoHwAb\src\IoHwAb_InPut.o
+                0x00000fdc                IoHwAb_InputGetState
+ .text.IoHwAb_OutPutInit
+                0x00000ff8       0x18 Ecu\IoHwAb\src\IoHwAb_OutPut.o
+                0x00000ff8                IoHwAb_OutPutInit
+ .text.IoHwAb_OutPutData
+                0x00001010       0x30 Ecu\IoHwAb\src\IoHwAb_OutPut.o
+                0x00001010                IoHwAb_OutPutData
+ .text.IoHwAb_OutPutHandle
+                0x00001040       0x9c Ecu\IoHwAb\src\IoHwAb_OutPut.o
+                0x00001040                IoHwAb_OutPutHandle
+ .text.IoHwAb_TemperatureInit
+                0x000010dc       0x18 Ecu\IoHwAb\src\IoHwAb_Temp.o
+                0x000010dc                IoHwAb_TemperatureInit
+ .text.IoHwAb_TemperatureDataSave
+                0x000010f4       0x1c Ecu\IoHwAb\src\IoHwAb_Temp.o
+                0x000010f4                IoHwAb_TemperatureDataSave
+ .text.IoHwAb_TemperatureHandle
+                0x00001110       0x60 Ecu\IoHwAb\src\IoHwAb_Temp.o
+                0x00001110                IoHwAb_TemperatureHandle
+ .text.IoHwAb_GetTemperatureVal
+                0x00001170       0x18 Ecu\IoHwAb\src\IoHwAb_Temp.o
+                0x00001170                IoHwAb_GetTemperatureVal
+ .text.IoHwAb_VoltageInit
+                0x00001188       0x30 Ecu\IoHwAb\src\IoHwAb_Voltage.o
+                0x00001188                IoHwAb_VoltageInit
+ .text.IoHwAb_VoltageDataSave
+                0x000011b8       0x38 Ecu\IoHwAb\src\IoHwAb_Voltage.o
+                0x000011b8                IoHwAb_VoltageDataSave
+ .text.IoHwAb_VoltageHandle
+                0x000011f0       0x68 Ecu\IoHwAb\src\IoHwAb_Voltage.o
+                0x000011f0                IoHwAb_VoltageHandle
+ .text.IoHwAb_GetVoltageVal
+                0x00001258       0x18 Ecu\IoHwAb\src\IoHwAb_Voltage.o
+                0x00001258                IoHwAb_GetVoltageVal
+ .text.Tm_Init  0x00001270       0x40 Ecu\Tm\Tm.o
+                0x00001270                Tm_Init
+ .text.Tm_ResetTimer
+                0x000012b0       0x48 Ecu\Tm\Tm.o
+                0x000012b0                Tm_ResetTimer
+ .text.Tm_GetTimeSpan
+                0x000012f8       0x48 Ecu\Tm\Tm.o
+                0x000012f8                Tm_GetTimeSpan
+ .text.Adc_ValidGroupCheck
+                0x00001340       0x34 Mcal\Adc\Source\Adc.o
+ .text.Adc_InitAndGroupValidErrCheck
+                0x00001374       0x24 Mcal\Adc\Source\Adc.o
+ .text.Adc_CheckGroupQueueIndex
+                0x00001398       0x54 Mcal\Adc\Source\Adc.o
+ .text.Adc_UpdateStatusReadGroupNoInt
+                0x000013ec       0x48 Mcal\Adc\Source\Adc.o
+ .text.Adc_GetGroupStatus
+                0x00001434       0xa8 Mcal\Adc\Source\Adc.o
+                0x00001434                Adc_GetGroupStatus
+ .text.Adc_Init
+                0x000014dc       0xb8 Mcal\Adc\Source\Adc.o
+                0x000014dc                Adc_Init
+ .text.Adc_ReadGroup
+                0x00001594      0x2c8 Mcal\Adc\Source\Adc.o
+                0x00001594                Adc_ReadGroup
+ .text.Adc_SetupResultBuffer
+                0x0000185c       0x4c Mcal\Adc\Source\Adc.o
+                0x0000185c                Adc_SetupResultBuffer
+ .text.Adc_StartGroupConversion
+                0x000018a8       0xd4 Mcal\Adc\Source\Adc.o
+                0x000018a8                Adc_StartGroupConversion
+ .text.Adc_Lld_Init
+                0x0000197c        0x8 Mcal\Adc\Source\Adc_Lld.o
+                0x0000197c                Adc_Lld_Init
+ .text.Adc_Lld_StopConversion
+                0x00001984        0x8 Mcal\Adc\Source\Adc_Lld.o
+                0x00001984                Adc_Lld_StopConversion
+ .text.Adc_Lld_StartConversion
+                0x0000198c        0x8 Mcal\Adc\Source\Adc_Lld.o
+                0x0000198c                Adc_Lld_StartConversion
+ .text.Adc_Lld_ReadSeqConvEndIntFlag
+                0x00001994        0x8 Mcal\Adc\Source\Adc_Lld.o
+                0x00001994                Adc_Lld_ReadSeqConvEndIntFlag
+ .text.Adc_Lld_ClearSeqConvEndIntFlag
+                0x0000199c        0x8 Mcal\Adc\Source\Adc_Lld.o
+                0x0000199c                Adc_Lld_ClearSeqConvEndIntFlag
+ .text.Adc_Lld_ReadConversionResults
+                0x000019a4       0x2a Mcal\Adc\Source\Adc_Lld.o
+                0x000019a4                Adc_Lld_ReadConversionResults
+ *fill*         0x000019ce        0x2 
+ .text.Adc_Lld_LoadGroupToHwUnit
+                0x000019d0       0x70 Mcal\Adc\Source\Adc_Lld.o
+                0x000019d0                Adc_Lld_LoadGroupToHwUnit
+ .text.Adc_Lld_GroupIndexCheck
+                0x00001a40       0x30 Mcal\Adc\Source\Adc_Lld.o
+                0x00001a40                Adc_Lld_GroupIndexCheck
+ .text.Adc_Lld_GroupStatusUpdata
+                0x00001a70       0x70 Mcal\Adc\Source\Adc_Lld.o
+                0x00001a70                Adc_Lld_GroupStatusUpdata
+ .text.Adc_Lld_QueueDataUpdata
+                0x00001ae0       0xb4 Mcal\Adc\Source\Adc_Lld.o
+                0x00001ae0                Adc_Lld_QueueDataUpdata
+ .text.Dio_ReadChannel
+                0x00001b94       0x24 Mcal\Dio\src\Dio.o
+                0x00001b94                Dio_ReadChannel
+ .text.Dio_WriteChannel
+                0x00001bb8       0x24 Mcal\Dio\src\Dio.o
+                0x00001bb8                Dio_WriteChannel
+ .text.Gpt_Init
+                0x00001bdc       0xc0 Mcal\Gpt\src\Gpt.o
+                0x00001bdc                Gpt_Init
+ .text.Gpt_EnableNotification
+                0x00001c9c       0x54 Mcal\Gpt\src\Gpt.o
+                0x00001c9c                Gpt_EnableNotification
+ .text.Gpt_GetPredefTimerValue
+                0x00001cf0       0x60 Mcal\Gpt\src\Gpt.o
+                0x00001cf0                Gpt_GetPredefTimerValue
+ .text.Gpt_StartTimer
+                0x00001d50       0x60 Mcal\Gpt\src\Gpt.o
+                0x00001d50                Gpt_StartTimer
+ .text.Gpt_Lld_LptmrInitInstance
+                0x00001db0        0xc Mcal\Gpt\src\Gpt_Lld_Lptmr.o
+                0x00001db0                Gpt_Lld_LptmrInitInstance
+ .text.Gpt_Lld_Lptmr_Init
+                0x00001dbc       0x34 Mcal\Gpt\src\Gpt_Lld_Lptmr.o
+                0x00001dbc                Gpt_Lld_Lptmr_Init
+ .text.Gpt_Lld_Lptmr_StartTimer
+                0x00001df0       0x28 Mcal\Gpt\src\Gpt_Lld_Lptmr.o
+                0x00001df0                Gpt_Lld_Lptmr_StartTimer
+ .text.lpTMR0_IRQHandler
+                0x00001e18       0x3c Mcal\Gpt\src\Gpt_Lld_Lptmr.o
+                0x00001e18                lpTMR0_IRQHandler
+ .text.Gpt_Lld_Lptmr_GetTimeElapsed
+                0x00001e54       0x30 Mcal\Gpt\src\Gpt_Lld_Lptmr.o
+                0x00001e54                Gpt_Lld_Lptmr_GetTimeElapsed
+ .text.Gpt_Lld_Lptmr_GetTimerState
+                0x00001e84        0xc Mcal\Gpt\src\Gpt_Lld_Lptmr.o
+                0x00001e84                Gpt_Lld_Lptmr_GetTimerState
+ .text.Gpt_Lld_Lptmr_EnNotification
+                0x00001e90       0x1c Mcal\Gpt\src\Gpt_Lld_Lptmr.o
+                0x00001e90                Gpt_Lld_Lptmr_EnNotification
+ .text.Gpt_Lld_Ptmr_ChannelIrqProcess
+                0x00001eac       0x48 Mcal\Gpt\src\Gpt_Lld_Ptmr.o
+ .text.Gpt_Lld_Ptmr_InitInstance
+                0x00001ef4        0x8 Mcal\Gpt\src\Gpt_Lld_Ptmr.o
+                0x00001ef4                Gpt_Lld_Ptmr_InitInstance
+ .text.Gpt_Lld_Ptmr_InitChannel
+                0x00001efc       0x50 Mcal\Gpt\src\Gpt_Lld_Ptmr.o
+                0x00001efc                Gpt_Lld_Ptmr_InitChannel
+ .text.Gpt_Lld_Ptmr_StartChannel
+                0x00001f4c       0x44 Mcal\Gpt\src\Gpt_Lld_Ptmr.o
+                0x00001f4c                Gpt_Lld_Ptmr_StartChannel
+ .text.pTMR0_IRQHandler
+                0x00001f90       0x5c Mcal\Gpt\src\Gpt_Lld_Ptmr.o
+                0x00001f90                pTMR0_IRQHandler
+ .text.Gpt_Lld_Ptmr_GetChTimeElapsed
+                0x00001fec       0x78 Mcal\Gpt\src\Gpt_Lld_Ptmr.o
+                0x00001fec                Gpt_Lld_Ptmr_GetChTimeElapsed
+ .text.Gpt_Lld_Ptmr_GetTimerState
+                0x00002064       0x18 Mcal\Gpt\src\Gpt_Lld_Ptmr.o
+                0x00002064                Gpt_Lld_Ptmr_GetTimerState
+ .text.Gpt_Lld_Ptmr_EnableNotification
+                0x0000207c       0x28 Mcal\Gpt\src\Gpt_Lld_Ptmr.o
+                0x0000207c                Gpt_Lld_Ptmr_EnableNotification
+ .text.Gpt_Mld_InitInstances
+                0x000020a4       0x44 Mcal\Gpt\src\Gpt_Mld.o
+                0x000020a4                Gpt_Mld_InitInstances
+ .text.Gpt_Mld_Init
+                0x000020e8       0x56 Mcal\Gpt\src\Gpt_Mld.o
+                0x000020e8                Gpt_Mld_Init
+ .text.Gpt_Mld_StartTimer
+                0x0000213e       0x4a Mcal\Gpt\src\Gpt_Mld.o
+                0x0000213e                Gpt_Mld_StartTimer
+ .text.Gpt_Mld_CheckChannel
+                0x00002188        0xc Mcal\Gpt\src\Gpt_Mld.o
+                0x00002188                Gpt_Mld_CheckChannel
+ .text.Gpt_Mld_GetChannelState
+                0x00002194       0x1e Mcal\Gpt\src\Gpt_Mld.o
+                0x00002194                Gpt_Mld_GetChannelState
+ *fill*         0x000021b2        0x2 
+ .text.Gpt_Mld_EnableNotification
+                0x000021b4       0x2c Mcal\Gpt\src\Gpt_Mld.o
+                0x000021b4                Gpt_Mld_EnableNotification
+ .text.Gpt_Mld_GetTimeElapsed
+                0x000021e0       0x1e Mcal\Gpt\src\Gpt_Mld.o
+                0x000021e0                Gpt_Mld_GetTimeElapsed
+ *fill*         0x000021fe        0x2 
+ .text.Mcu_Init
+                0x00002200       0x18 Mcal\Mcu\src\Mcu.o
+                0x00002200                Mcu_Init
+ .text.Mcu_InitClock
+                0x00002218       0x34 Mcal\Mcu\src\Mcu.o
+                0x00002218                Mcu_InitClock
+ .text.Port_Init
+                0x0000224c       0x22 Mcal\Port\src\Port.o
+                0x0000224c                Port_Init
+ *fill*         0x0000226e        0x2 
+ .text.Pwm_Init
+                0x00002270       0x4c Mcal\Pwm\src\Pwm.o
+                0x00002270                Pwm_Init
+ .text.Pwm_CheckHwChannelCfg
+                0x000022bc       0x90 Mcal\Pwm\src\Pwm.o
+                0x000022bc                Pwm_CheckHwChannelCfg
+ .text.Pwm_SetDutyCycle
+                0x0000234c       0x1e Mcal\Pwm\src\Pwm.o
+                0x0000234c                Pwm_SetDutyCycle
+ .text.Pwm_Mld_InitInstance
+                0x0000236a       0x28 Mcal\Pwm\src\Pwm_Mld.o
+                0x0000236a                Pwm_Mld_InitInstance
+ *fill*         0x00002392        0x2 
+ .text.Pwm_Mld_SetDutyCycle
+                0x00002394       0x48 Mcal\Pwm\src\Pwm_Mld.o
+                0x00002394                Pwm_Mld_SetDutyCycle
+ .text.Wdg_Init
+                0x000023dc       0x24 Mcal\Wdg\src\Wdg.o
+                0x000023dc                Wdg_Init
+ .text.Wdg_SetTriggerCondition
+                0x00002400       0x2c Mcal\Wdg\src\Wdg.o
+                0x00002400                Wdg_SetTriggerCondition
+ .text.SystemInit
+                0x0000242c       0x50 Mcal\platform\devices\YTM32B1LE0\startup\system_YTM32B1LE0.o
+                0x0000242c                SystemInit
+ .text.init_data_bss
+                0x0000247c       0xd4 Mcal\platform\devices\startup.o
+                0x0000247c                init_data_bss
+ .text.ADC_DRV_Start
+                0x00002550       0x20 Mcal\platform\drivers\src\adc\adc_driver.o
+                0x00002550                ADC_DRV_Start
+ .text.ADC_DRV_Stop
+                0x00002570       0x24 Mcal\platform\drivers\src\adc\adc_driver.o
+                0x00002570                ADC_DRV_Stop
+ .text.ADC_DRV_ConfigHwCompare
+                0x00002594       0x70 Mcal\platform\drivers\src\adc\adc_driver.o
+                0x00002594                ADC_DRV_ConfigHwCompare
+ .text.ADC_DRV_ConfigSequence
+                0x00002604       0xa4 Mcal\platform\drivers\src\adc\adc_driver.o
+                0x00002604                ADC_DRV_ConfigSequence
+ .text.ADC_DRV_ConfigConverter
+                0x000026a8      0x110 Mcal\platform\drivers\src\adc\adc_driver.o
+                0x000026a8                ADC_DRV_ConfigConverter
+ .text.ADC_DRV_GetSequenceConfig
+                0x000027b8       0x44 Mcal\platform\drivers\src\adc\adc_driver.o
+                0x000027b8                ADC_DRV_GetSequenceConfig
+ .text.ADC_DRV_GetEndOfSequenceFlag
+                0x000027fc       0x10 Mcal\platform\drivers\src\adc\adc_driver.o
+                0x000027fc                ADC_DRV_GetEndOfSequenceFlag
+ .text.ADC_DRV_ReadFIFO
+                0x0000280c        0xc Mcal\platform\drivers\src\adc\adc_driver.o
+                0x0000280c                ADC_DRV_ReadFIFO
+ .text.ADC_DRV_ClearEoseqFlagCmd
+                0x00002818        0xc Mcal\platform\drivers\src\adc\adc_driver.o
+                0x00002818                ADC_DRV_ClearEoseqFlagCmd
+ .text.CLOCK_SYS_ConfigureSystemClock
+                0x00002824       0x3c Mcal\platform\drivers\src\clock\YTM32B1Lx\clock_YTM32B1Lx.o
+ .text.CLOCK_DRV_GetFreq
+                0x00002860      0x148 Mcal\platform\drivers\src\clock\YTM32B1Lx\clock_YTM32B1Lx.o
+                0x00002860                CLOCK_DRV_GetFreq
+ .text.CLOCK_SYS_Init
+                0x000029a8       0x18 Mcal\platform\drivers\src\clock\YTM32B1Lx\clock_YTM32B1Lx.o
+                0x000029a8                CLOCK_SYS_Init
+ .text.CLOCK_SYS_GetFreq
+                0x000029c0        0x8 Mcal\platform\drivers\src\clock\YTM32B1Lx\clock_YTM32B1Lx.o
+                0x000029c0                CLOCK_SYS_GetFreq
+ .text.CLOCK_DRV_Init
+                0x000029c8      0x3a0 Mcal\platform\drivers\src\clock\YTM32B1Lx\clock_YTM32B1Lx.o
+                0x000029c8                CLOCK_DRV_Init
+ .text.CLOCK_SYS_UpdateConfiguration
+                0x00002d68      0x110 Mcal\platform\drivers\src\clock\YTM32B1Lx\clock_YTM32B1Lx.o
+                0x00002d68                CLOCK_SYS_UpdateConfiguration
+ .text.eTMR_DRV_Enable
+                0x00002e78       0x14 Mcal\platform\drivers\src\etmr\etmr_common.o
+                0x00002e78                eTMR_DRV_Enable
+ .text.eTMR_DRV_GetChannelNum
+                0x00002e8c       0x38 Mcal\platform\drivers\src\etmr\etmr_common.o
+                0x00002e8c                eTMR_DRV_GetChannelNum
+ .text.eTMR_DRV_SetLdok
+                0x00002ec4       0x18 Mcal\platform\drivers\src\etmr\etmr_common.o
+                0x00002ec4                eTMR_DRV_SetLdok
+ .text.eTMR_DRV_ClearLdok
+                0x00002edc       0x18 Mcal\platform\drivers\src\etmr\etmr_common.o
+                0x00002edc                eTMR_DRV_ClearLdok
+ .text.eTMR_DRV_SetSync
+                0x00002ef4      0x13c Mcal\platform\drivers\src\etmr\etmr_common.o
+                0x00002ef4                eTMR_DRV_SetSync
+ .text.eTMR_DRV_SetOutputTrigger
+                0x00003030       0xe0 Mcal\platform\drivers\src\etmr\etmr_common.o
+                0x00003030                eTMR_DRV_SetOutputTrigger
+ .text.eTMR_DRV_GetStatusFlags
+                0x00003110       0x8c Mcal\platform\drivers\src\etmr\etmr_common.o
+                0x00003110                eTMR_DRV_GetStatusFlags
+ .text.eTMR_DRV_GetFrequency
+                0x0000319c       0x4c Mcal\platform\drivers\src\etmr\etmr_common.o
+                0x0000319c                eTMR_DRV_GetFrequency
+ .text.eTMR_DRV_Init
+                0x000031e8      0x140 Mcal\platform\drivers\src\etmr\etmr_common.o
+                0x000031e8                eTMR_DRV_Init
+ .text.eTMR_DRV_ConvertFreqToPeriodTicks
+                0x00003328       0x14 Mcal\platform\drivers\src\etmr\etmr_common.o
+                0x00003328                eTMR_DRV_ConvertFreqToPeriodTicks
+ .text.eTMR_DRV_Reset
+                0x0000333c       0x20 Mcal\platform\drivers\src\etmr\etmr_hw_access.o
+                0x0000333c                eTMR_DRV_Reset
+ .text.eTMR_DRV_GetTofFlag
+                0x0000335c       0x14 Mcal\platform\drivers\src\etmr\etmr_hw_access.o
+                0x0000335c                eTMR_DRV_GetTofFlag
+ .text.eTMR_DRV_GetReloadFlag
+                0x00003370       0x14 Mcal\platform\drivers\src\etmr\etmr_hw_access.o
+                0x00003370                eTMR_DRV_GetReloadFlag
+ .text.eTMR_DRV_GetFaultFlag
+                0x00003384       0x3c Mcal\platform\drivers\src\etmr\etmr_hw_access.o
+                0x00003384                eTMR_DRV_GetFaultFlag
+ .text.eTMR_DRV_GetChnFlag
+                0x000033c0       0x60 Mcal\platform\drivers\src\etmr\etmr_hw_access.o
+                0x000033c0                eTMR_DRV_GetChnFlag
+ .text.eTMR_DRV_ClearTofFlag
+                0x00003420       0x14 Mcal\platform\drivers\src\etmr\etmr_hw_access.o
+                0x00003420                eTMR_DRV_ClearTofFlag
+ .text.eTMR_DRV_ClearChnFlag
+                0x00003434       0x14 Mcal\platform\drivers\src\etmr\etmr_hw_access.o
+                0x00003434                eTMR_DRV_ClearChnFlag
+ .text.eTMR_DRV_GetChnIoStatus
+                0x00003448       0x14 Mcal\platform\drivers\src\etmr\etmr_hw_access.o
+                0x00003448                eTMR_DRV_GetChnIoStatus
+ .text.eTMR_DRV_SetChnCompMode
+                0x0000345c       0x78 Mcal\platform\drivers\src\etmr\etmr_hw_access.o
+                0x0000345c                eTMR_DRV_SetChnCompMode
+ .text.eTMR_DRV_SetFaultChnPol
+                0x000034d4       0x70 Mcal\platform\drivers\src\etmr\etmr_hw_access.o
+                0x000034d4                eTMR_DRV_SetFaultChnPol
+ .text.eTMR_DRV_SetFaultChnEnable
+                0x00003544       0x60 Mcal\platform\drivers\src\etmr\etmr_hw_access.o
+                0x00003544                eTMR_DRV_SetFaultChnEnable
+ .text.eTMR_DRV_InputCaptureHandler
+                0x000035a4      0x13c Mcal\platform\drivers\src\etmr\etmr_ic_driver.o
+ .text.eTMR0_CH_0_7_IRQHandler
+                0x000036e0       0x34 Mcal\platform\drivers\src\etmr\etmr_ic_driver.o
+                0x000036e0                eTMR0_CH_0_7_IRQHandler
+ .text.eTMR1_IRQHandler
+                0x00003714       0x34 Mcal\platform\drivers\src\etmr\etmr_ic_driver.o
+                0x00003714                eTMR1_IRQHandler
+ .text.eTMR2_IRQHandler
+                0x00003748       0x38 Mcal\platform\drivers\src\etmr\etmr_ic_driver.o
+                0x00003748                eTMR2_IRQHandler
+ .text.eTMR_DRV_CalculateDutyCycle
+                0x00003780      0x1ec Mcal\platform\drivers\src\etmr\etmr_pwm_driver.o
+ .text.eTMR_DRV_InitPwmChannel
+                0x0000396c      0x1a8 Mcal\platform\drivers\src\etmr\etmr_pwm_driver.o
+                0x0000396c                eTMR_DRV_InitPwmChannel
+ .text.eTMR_DRV_InitFault
+                0x00003b14      0x158 Mcal\platform\drivers\src\etmr\etmr_pwm_driver.o
+                0x00003b14                eTMR_DRV_InitFault
+ .text.eTMR_DRV_UpdatePwmChannel
+                0x00003c6c       0x78 Mcal\platform\drivers\src\etmr\etmr_pwm_driver.o
+                0x00003c6c                eTMR_DRV_UpdatePwmChannel
+ .text.eTMR_DRV_InitPwmDutyCycleChannel
+                0x00003ce4       0x50 Mcal\platform\drivers\src\etmr\etmr_pwm_driver.o
+                0x00003ce4                eTMR_DRV_InitPwmDutyCycleChannel
+ .text.eTMR_DRV_InitPwm
+                0x00003d34       0x58 Mcal\platform\drivers\src\etmr\etmr_pwm_driver.o
+                0x00003d34                eTMR_DRV_InitPwm
+ .text.INT_SYS_EnableIRQ
+                0x00003d8c       0x18 Mcal\platform\drivers\src\interrupt\interrupt_manager.o
+                0x00003d8c                INT_SYS_EnableIRQ
+ .text.INT_SYS_DisableIRQ
+                0x00003da4       0x20 Mcal\platform\drivers\src\interrupt\interrupt_manager.o
+                0x00003da4                INT_SYS_DisableIRQ
+ .text.INT_SYS_EnableIRQGlobal
+                0x00003dc4       0x1c Mcal\platform\drivers\src\interrupt\interrupt_manager.o
+                0x00003dc4                INT_SYS_EnableIRQGlobal
+ .text.INT_SYS_DisableIRQGlobal
+                0x00003de0       0x10 Mcal\platform\drivers\src\interrupt\interrupt_manager.o
+                0x00003de0                INT_SYS_DisableIRQGlobal
+ .text.lptmr_ChooseClkConfig
+                0x00003df0      0x148 Mcal\platform\drivers\src\lptmr\lptmr_driver.o
+ .text.lpTMR_DRV_SetConfig
+                0x00003f38      0x108 Mcal\platform\drivers\src\lptmr\lptmr_driver.o
+                0x00003f38                lpTMR_DRV_SetConfig
+ .text.lpTMR_DRV_SetCompareValueByCount
+                0x00004040       0x34 Mcal\platform\drivers\src\lptmr\lptmr_driver.o
+                0x00004040                lpTMR_DRV_SetCompareValueByCount
+ .text.lpTMR_DRV_ClearCompareFlag
+                0x00004074       0x10 Mcal\platform\drivers\src\lptmr\lptmr_driver.o
+                0x00004074                lpTMR_DRV_ClearCompareFlag
+ .text.lpTMR_DRV_SetInterrupt
+                0x00004084       0x14 Mcal\platform\drivers\src\lptmr\lptmr_driver.o
+                0x00004084                lpTMR_DRV_SetInterrupt
+ .text.lpTMR_DRV_GetCounterValueByCount
+                0x00004098       0x10 Mcal\platform\drivers\src\lptmr\lptmr_driver.o
+                0x00004098                lpTMR_DRV_GetCounterValueByCount
+ .text.lpTMR_DRV_StartCounter
+                0x000040a8       0x10 Mcal\platform\drivers\src\lptmr\lptmr_driver.o
+                0x000040a8                lpTMR_DRV_StartCounter
+ .text.lpTMR_DRV_StopCounter
+                0x000040b8       0x10 Mcal\platform\drivers\src\lptmr\lptmr_driver.o
+                0x000040b8                lpTMR_DRV_StopCounter
+ .text.lpTMR_Init
+                0x000040c8       0x16 Mcal\platform\drivers\src\lptmr\lptmr_hw_access.o
+                0x000040c8                lpTMR_Init
+ *fill*         0x000040de        0x2 
+ .text.PINS_Init
+                0x000040e0      0x140 Mcal\platform\drivers\src\pins\pins_port_hw_access.o
+                0x000040e0                PINS_Init
+ .text.pTMR_DRV_Init
+                0x00004220       0xa0 Mcal\platform\drivers\src\ptmr\ptmr_driver.o
+                0x00004220                pTMR_DRV_Init
+ .text.pTMR_DRV_StartTimerChannels
+                0x000042c0       0x18 Mcal\platform\drivers\src\ptmr\ptmr_driver.o
+                0x000042c0                pTMR_DRV_StartTimerChannels
+ .text.pTMR_DRV_StopTimerChannels
+                0x000042d8       0x18 Mcal\platform\drivers\src\ptmr\ptmr_driver.o
+                0x000042d8                pTMR_DRV_StopTimerChannels
+ .text.pTMR_DRV_SetTimerPeriodByUs
+                0x000042f0       0x50 Mcal\platform\drivers\src\ptmr\ptmr_driver.o
+                0x000042f0                pTMR_DRV_SetTimerPeriodByUs
+ .text.pTMR_DRV_InitChannel
+                0x00004340       0x8c Mcal\platform\drivers\src\ptmr\ptmr_driver.o
+                0x00004340                pTMR_DRV_InitChannel
+ .text.pTMR_DRV_SetTimerPeriodByCount
+                0x000043cc       0x10 Mcal\platform\drivers\src\ptmr\ptmr_driver.o
+                0x000043cc                pTMR_DRV_SetTimerPeriodByCount
+ .text.pTMR_DRV_GetCurrentTimerCount
+                0x000043dc       0x10 Mcal\platform\drivers\src\ptmr\ptmr_driver.o
+                0x000043dc                pTMR_DRV_GetCurrentTimerCount
+ .text.pTMR_DRV_EnableTimerChannelInterrupt
+                0x000043ec       0x18 Mcal\platform\drivers\src\ptmr\ptmr_driver.o
+                0x000043ec                pTMR_DRV_EnableTimerChannelInterrupt
+ .text.pTMR_DRV_DisableTimerChannelInterrupt
+                0x00004404       0x18 Mcal\platform\drivers\src\ptmr\ptmr_driver.o
+                0x00004404                pTMR_DRV_DisableTimerChannelInterrupt
+ .text.pTMR_DRV_GetInterruptFlagTimerChannels
+                0x0000441c       0x14 Mcal\platform\drivers\src\ptmr\ptmr_driver.o
+                0x0000441c                pTMR_DRV_GetInterruptFlagTimerChannels
+ .text.pTMR_DRV_ClearInterruptFlagTimerChannels
+                0x00004430       0x1c Mcal\platform\drivers\src\ptmr\ptmr_driver.o
+                0x00004430                pTMR_DRV_ClearInterruptFlagTimerChannels
+ .text.WDG_DRV_Init
+                0x0000444c       0x34 Mcal\platform\drivers\src\wdg\wdg_driver.o
+                0x0000444c                WDG_DRV_Init
+ .text.WDG_DRV_Trigger
+                0x00004480       0x18 Mcal\platform\drivers\src\wdg\wdg_driver.o
+                0x00004480                WDG_DRV_Trigger
+ .text.WDG_DRV_SetTimeout
+                0x00004498       0x28 Mcal\platform\drivers\src\wdg\wdg_driver.o
+                0x00004498                WDG_DRV_SetTimeout
+ .text.WDG_Config
+                0x000044c0       0xc4 Mcal\platform\drivers\src\wdg\wdg_hw_access.o
+                0x000044c0                WDG_Config
+ .text.memset   0x00004584       0xa8 d:/yuntuide/tools/bin/../lib/gcc/arm-none-eabi/10.3.1/../../../../arm-none-eabi/lib/thumb/v6-m/nofp\libg.a(lib_a-memset.o)
+                0x00004584                memset
+ .text.startup.register_fini
+                0x0000462c       0x18 d:/yuntuide/tools/bin/../lib/gcc/arm-none-eabi/10.3.1/../../../../arm-none-eabi/lib/thumb/v6-m/nofp\libg.a(lib_a-__call_atexit.o)
+ .text.atexit   0x00004644       0x10 d:/yuntuide/tools/bin/../lib/gcc/arm-none-eabi/10.3.1/../../../../arm-none-eabi/lib/thumb/v6-m/nofp\libg.a(lib_a-atexit.o)
+                0x00004644                atexit
+ .text.__libc_fini_array
+                0x00004654       0x28 d:/yuntuide/tools/bin/../lib/gcc/arm-none-eabi/10.3.1/../../../../arm-none-eabi/lib/thumb/v6-m/nofp\libg.a(lib_a-fini.o)
+                0x00004654                __libc_fini_array
+ .text.__retarget_lock_acquire_recursive
+                0x0000467c        0x4 d:/yuntuide/tools/bin/../lib/gcc/arm-none-eabi/10.3.1/../../../../arm-none-eabi/lib/thumb/v6-m/nofp\libg.a(lib_a-lock.o)
+                0x0000467c                __retarget_lock_acquire_recursive
+ .text.__retarget_lock_release_recursive
+                0x00004680        0x4 d:/yuntuide/tools/bin/../lib/gcc/arm-none-eabi/10.3.1/../../../../arm-none-eabi/lib/thumb/v6-m/nofp\libg.a(lib_a-lock.o)
+                0x00004680                __retarget_lock_release_recursive
+ .text.__register_exitproc
+                0x00004684       0xac d:/yuntuide/tools/bin/../lib/gcc/arm-none-eabi/10.3.1/../../../../arm-none-eabi/lib/thumb/v6-m/nofp\libg.a(lib_a-__atexit.o)
+                0x00004684                __register_exitproc
+ *(.rodata)
+ *(.rodata*)
+ .rodata.deratePwr_Array
+                0x00004730        0x8 App\TherDerate\TherDerate.o
+ .rodata.temperVal_Array
+                0x00004738        0x8 App\TherDerate\TherDerate.o
+ .rodata.Lv_Index_Config
+                0x00004740        0xa Ecu\IoHwAb\src\IoHwAb_InPut.o
+ *fill*         0x0000474a        0x2 
+ .rodata.Ntc_Table
+                0x0000474c      0x32c Ecu\IoHwAb\src\IoHwAb_Temp.o
+ .rodata.Vol_Index_Config
+                0x00004a78        0xa Ecu\IoHwAb\src\IoHwAb_Voltage.o
+ *fill*         0x00004a82        0x2 
+ .rodata.Adc_Config
+                0x00004a84        0xc Mcal\Adc\Source\Adc_PBcfg.o
+                0x00004a84                Adc_Config
+ .rodata.Adc_GourpsConfiguration
+                0x00004a90       0x10 Mcal\Adc\Source\Adc_PBcfg.o
+                0x00004a90                Adc_GourpsConfiguration
+ .rodata.Adc_HwUnitConfiguration
+                0x00004aa0        0x1 Mcal\Adc\Source\Adc_PBcfg.o
+                0x00004aa0                Adc_HwUnitConfiguration
+ *fill*         0x00004aa1        0x3 
+ .rodata.adc_config0
+                0x00004aa4       0x20 Mcal\Adc\Source\Adc_PBcfg.o
+                0x00004aa4                adc_config0
+ .rodata.adc_config1
+                0x00004ac4       0x20 Mcal\Adc\Source\Adc_PBcfg.o
+                0x00004ac4                adc_config1
+ .rodata.Dio_PortList
+                0x00004ae4       0x14 Mcal\Dio\src\Dio.o
+ .rodata.GptChannelIdToIndexMap
+                0x00004af8        0x1 Mcal\Gpt\src\Gpt_PBcfg.o
+                0x00004af8                GptChannelIdToIndexMap
+ *fill*         0x00004af9        0x3 
+ .rodata.GptHwChannelConfig0
+                0x00004afc       0x1c Mcal\Gpt\src\Gpt_PBcfg.o
+ .rodata.GptHwChannelConfig1
+                0x00004b18       0x1c Mcal\Gpt\src\Gpt_PBcfg.o
+ .rodata.Gpt_ChannelConfigs
+                0x00004b34       0x18 Mcal\Gpt\src\Gpt_PBcfg.o
+ .rodata.Gpt_Config
+                0x00004b4c       0x18 Mcal\Gpt\src\Gpt_PBcfg.o
+                0x00004b4c                Gpt_Config
+ .rodata.Gpt_InstanceConfigs
+                0x00004b64       0x10 Mcal\Gpt\src\Gpt_PBcfg.o
+ .rodata.Gpt_PredefTimerIdToIndexMap
+                0x00004b74        0x1 Mcal\Gpt\src\Gpt_PBcfg.o
+                0x00004b74                Gpt_PredefTimerIdToIndexMap
+ *fill*         0x00004b75        0x3 
+ .rodata.Mcu_Config
+                0x00004b78       0x10 Mcal\Mcu\src\Mcu_PBcfg.o
+                0x00004b78                Mcu_Config
+ .rodata.clock_config0CmuConfig
+                0x00004b88        0xc Mcal\Mcu\src\Mcu_PBcfg.o
+                0x00004b88                clock_config0CmuConfig
+ .rodata.clock_config0PeripheralClockConfig
+                0x00004b94       0x34 Mcal\Mcu\src\Mcu_PBcfg.o
+                0x00004b94                clock_config0PeripheralClockConfig
+ .rodata.clock_config0ScuConfig
+                0x00004bc8       0x24 Mcal\Mcu\src\Mcu_PBcfg.o
+                0x00004bc8                clock_config0ScuConfig
+ .rodata.Port_Config
+                0x00004bec        0x8 Mcal\Port\src\Port_PBcfg.o
+                0x00004bec                Port_Config
+ .rodata.Pwm_ChannelConfigs
+                0x00004bf4        0xc Mcal\Pwm\src\Pwm_PBcfg.o
+ .rodata.Pwm_Config
+                0x00004c00       0x10 Mcal\Pwm\src\Pwm_PBcfg.o
+                0x00004c00                Pwm_Config
+ .rodata.Pwm_InstanceConfigs
+                0x00004c10       0x20 Mcal\Pwm\src\Pwm_PBcfg.o
+ .rodata.wdg_config
+                0x00004c30        0x8 Mcal\Wdg\src\Wdg_PBcfg.o
+                0x00004c30                wdg_config
+ .rodata.ETMR0_CM_Config
+                0x00004c38       0x10 Mcal\board\etmr_config.o
+                0x00004c38                ETMR0_CM_Config
+ .rodata.ETMR0_PWM_Config
+                0x00004c48       0x18 Mcal\board\etmr_config.o
+                0x00004c48                ETMR0_PWM_Config
+ .rodata.ETMR1_CM_Config
+                0x00004c60       0x10 Mcal\board\etmr_config.o
+                0x00004c60                ETMR1_CM_Config
+ .rodata.ETMR1_PWM_Config
+                0x00004c70       0x18 Mcal\board\etmr_config.o
+                0x00004c70                ETMR1_PWM_Config
+ .rodata.LPTMR_Config
+                0x00004c88       0x10 Mcal\board\lptmr_config.o
+                0x00004c88                LPTMR_Config
+ .rodata.PTMR_Config
+                0x00004c98        0x1 Mcal\board\ptmr_config.o
+                0x00004c98                PTMR_Config
+ *fill*         0x00004c99        0x3 
+ .rodata.ptmr_channel_0
+                0x00004c9c        0xc Mcal\board\ptmr_config.o
+                0x00004c9c                ptmr_channel_0
+ .rodata.ptmr_channel_1
+                0x00004ca8        0xc Mcal\board\ptmr_config.o
+                0x00004ca8                ptmr_channel_1
+ .rodata.wdg_config0
+                0x00004cb4       0x14 Mcal\board\wdg_config.o
+                0x00004cb4                wdg_config0
+ .rodata.CLOCK_DRV_GetFreq
+                0x00004cc8       0x18 Mcal\platform\drivers\src\clock\YTM32B1Lx\clock_YTM32B1Lx.o
+ .rodata.clockNameMappings
+                0x00004ce0       0x58 Mcal\platform\drivers\src\clock\YTM32B1Lx\clock_YTM32B1Lx.o
+                0x00004ce0                clockNameMappings
+ .rodata.g_etmrBase
+                0x00004d38        0xc Mcal\platform\drivers\src\etmr\etmr_common.o
+                0x00004d38                g_etmrBase
+ .rodata.g_etmrChannelNum
+                0x00004d44        0x3 Mcal\platform\drivers\src\etmr\etmr_common.o
+                0x00004d44                g_etmrChannelNum
+ *fill*         0x00004d47        0x1 
+ .rodata.g_etmrOverflowIrqId
+                0x00004d48        0x3 Mcal\platform\drivers\src\etmr\etmr_common.o
+                0x00004d48                g_etmrOverflowIrqId
+ *fill*         0x00004d4b        0x1 
+ .rodata.eTMR_DRV_GetChnFlag
+                0x00004d4c       0x20 Mcal\platform\drivers\src\etmr\etmr_hw_access.o
+ .rodata.ptmrIrqId
+                0x00004d6c        0x4 Mcal\platform\drivers\src\ptmr\ptmr_driver.o
+ .rodata._global_impure_ptr
+                0x00004d70        0x4 d:/yuntuide/tools/bin/../lib/gcc/arm-none-eabi/10.3.1/../../../../arm-none-eabi/lib/thumb/v6-m/nofp\libg.a(lib_a-impure.o)
+                0x00004d70                _global_impure_ptr
+ *(.init)
+ .init          0x00004d74        0x4 d:/yuntuide/tools/bin/../lib/gcc/arm-none-eabi/10.3.1/thumb/v6-m/nofp/crti.o
+                0x00004d74                _init
+ *(.fini)
+ .fini          0x00004d78        0x4 d:/yuntuide/tools/bin/../lib/gcc/arm-none-eabi/10.3.1/thumb/v6-m/nofp/crti.o
+                0x00004d78                _fini
+ *(.eh_frame)
+ .eh_frame      0x00004d7c        0x0 d:/yuntuide/tools/bin/../lib/gcc/arm-none-eabi/10.3.1/thumb/v6-m/nofp/crtbegin.o
+                0x00004d7c                . = ALIGN (0x4)
+
+.glue_7         0x00004d7c        0x0
+ .glue_7        0x00004d7c        0x0 linker stubs
+
+.glue_7t        0x00004d7c        0x0
+ .glue_7t       0x00004d7c        0x0 linker stubs
+
+.vfp11_veneer   0x00004d7c        0x0
+ .vfp11_veneer  0x00004d7c        0x0 linker stubs
+
+.v4_bx          0x00004d7c        0x0
+ .v4_bx         0x00004d7c        0x0 linker stubs
+
+.iplt           0x00004d7c        0x0
+ .iplt          0x00004d7c        0x0 d:/yuntuide/tools/bin/../lib/gcc/arm-none-eabi/10.3.1/thumb/v6-m/nofp/crtbegin.o
+
+.ARM            0x00004d7c        0x8
+                0x00004d7c                __exidx_start = .
+ *(.ARM.exidx*)
+ .ARM.exidx     0x00004d7c        0x8 d:/yuntuide/tools/bin/../lib/gcc/arm-none-eabi/10.3.1/thumb/v6-m/nofp\libgcc.a(_udivmoddi4.o)
+                0x00004d84                __exidx_end = .
+                0x00004d84                __etext = .
+                0x00004d84                __DATA_ROM = .
+
+.rel.dyn        0x00004d84        0x0
+ .rel.iplt      0x00004d84        0x0 d:/yuntuide/tools/bin/../lib/gcc/arm-none-eabi/10.3.1/thumb/v6-m/nofp/crtbegin.o
+
+.interrupts_ram
+                0x20000000       0xc0
+                0x20000000                . = ALIGN (0x4)
+                0x20000000                __VECTOR_RAM__ = .
+                0x20000000                __RAM_START = .
+                0x20000000                __interrupts_ram_start__ = .
+ *(.m_interrupts_ram)
+                0x200000c0                . = (. + M_VECTOR_RAM_SIZE)
+ *fill*         0x20000000       0xc0 
+                0x200000c0                . = ALIGN (0x4)
+                0x200000c0                __interrupts_ram_end__ = .
+                0x20000000                __VECTOR_RAM = DEFINED (__flash_vector_table__)?ORIGIN (m_interrupts):__VECTOR_RAM__
+                0x000000c0                __RAM_VECTOR_TABLE_SIZE = DEFINED (__flash_vector_table__)?0x0:(__interrupts_ram_end__ - __interrupts_ram_start__)
+
+.data           0x200000c0      0x70c load address 0x00004d84
+                0x200000c0                . = ALIGN (0x4)
+                0x200000c0                __DATA_RAM = .
+                0x200000c0                __data_start__ = .
+ *(.data)
+ *(.data*)
+ .data.IoHwAb_SigOut
+                0x200000c0       0x3c Ecu\IoHwAb\src\IoHwAb_OutPut.o
+ .data.channelconfig
+                0x200000fc       0x28 Ecu\Tm\Tm.o
+                0x200000fc                channelconfig
+ .data.tm_cfg   0x20000124        0x8 Ecu\Tm\Tm.o
+                0x20000124                tm_cfg
+ .data.clock_config0ClockManager
+                0x2000012c       0x10 Mcal\Mcu\src\Mcu_PBcfg.o
+                0x2000012c                clock_config0ClockManager
+ .data.g_clockManConfigsArr
+                0x2000013c        0x4 Mcal\Mcu\src\Mcu_PBcfg.o
+                0x2000013c                g_clockManConfigsArr
+ .data.g_pin_mux_InitConfigArr0
+                0x20000140      0x1c0 Mcal\Port\src\Port_PBcfg.o
+                0x20000140                g_pin_mux_InitConfigArr0
+ .data.ETMR0_CM_ConfigPwmSync
+                0x20000300        0xa Mcal\board\etmr_config.o
+                0x20000300                ETMR0_CM_ConfigPwmSync
+ *fill*         0x2000030a        0x2 
+ .data.ETMR0_CM_ConfigTrigConf
+                0x2000030c        0xc Mcal\board\etmr_config.o
+                0x2000030c                ETMR0_CM_ConfigTrigConf
+ .data.ETMR0_PWM_ConfigFaultConfig
+                0x20000318       0x17 Mcal\board\etmr_config.o
+                0x20000318                ETMR0_PWM_ConfigFaultConfig
+ *fill*         0x2000032f        0x1 
+ .data.ETMR0_PWM_ConfigIndChConfig
+                0x20000330       0x14 Mcal\board\etmr_config.o
+                0x20000330                ETMR0_PWM_ConfigIndChConfig
+ .data.ETMR1_CM_ConfigPwmSync
+                0x20000344        0xa Mcal\board\etmr_config.o
+                0x20000344                ETMR1_CM_ConfigPwmSync
+ *fill*         0x2000034e        0x2 
+ .data.ETMR1_CM_ConfigTrigConf
+                0x20000350        0xc Mcal\board\etmr_config.o
+                0x20000350                ETMR1_CM_ConfigTrigConf
+ .data.ETMR1_PWM_ConfigFaultConfig
+                0x2000035c       0x17 Mcal\board\etmr_config.o
+                0x2000035c                ETMR1_PWM_ConfigFaultConfig
+ *fill*         0x20000373        0x1 
+ .data.ETMR1_PWM_ConfigIndChConfig
+                0x20000374       0x28 Mcal\board\etmr_config.o
+                0x20000374                ETMR1_PWM_ConfigIndChConfig
+ .data.SystemCoreClock
+                0x2000039c        0x4 Mcal\platform\devices\YTM32B1LE0\startup\system_YTM32B1LE0.o
+                0x2000039c                SystemCoreClock
+ .data.impure_data
+                0x200003a0      0x428 d:/yuntuide/tools/bin/../lib/gcc/arm-none-eabi/10.3.1/../../../../arm-none-eabi/lib/thumb/v6-m/nofp\libg.a(lib_a-impure.o)
+ .data.__atexit_recursive_mutex
+                0x200007c8        0x4 d:/yuntuide/tools/bin/../lib/gcc/arm-none-eabi/10.3.1/../../../../arm-none-eabi/lib/thumb/v6-m/nofp\libg.a(lib_a-__call_atexit.o)
+                0x200007c8                __atexit_recursive_mutex
+                0x200007cc                . = ALIGN (0x4)
+                0x200007cc                __data_end__ = .
+                0x00005490                __DATA_END = (__DATA_ROM + (__data_end__ - __data_start__))
+                0x00005490                __CODE_ROM = __DATA_END
+
+.igot.plt       0x200007cc        0x0 load address 0x00005490
+ .igot.plt      0x200007cc        0x0 d:/yuntuide/tools/bin/../lib/gcc/arm-none-eabi/10.3.1/thumb/v6-m/nofp/crtbegin.o
+
+.code           0x200007cc        0x0 load address 0x00005490
+                0x200007cc                . = ALIGN (0x4)
+                0x200007cc                __CODE_RAM = .
+                0x200007cc                __code_start__ = .
+                0x200007cc                __code_ram_start__ = .
+ *(.code_ram)
+                0x200007cc                . = ALIGN (0x4)
+                0x200007cc                __code_end__ = .
+                0x200007cc                __code_ram_end__ = .
+                0x00005490                __CODE_END = (__CODE_ROM + (__code_end__ - __code_start__))
+                0x00005490                __CUSTOM_ROM = __CODE_END
+
+.customSectionBlock
+                0x20000000        0x0 load address 0x00005490
+                0x20000000                __customSectionStart = .
+                0x20000000                __customSection_start__ = .
+ *(.customSection)
+                0x20000000                __customSection_end__ = .
+                0x00005490                __CUSTOM_END = (__CUSTOM_ROM + (__customSection_end__ - __customSection_start__))
+                0x00005490                __rom_end = __CUSTOM_END
+
+.preinit_array  0x200007cc        0x0 load address 0x00005490
+                0x200007cc                __preinit_array_start = .
+ *(.preinit_array)
+                0x200007cc                __preinit_array_end = .
+                0x00005490                __PREINIT_END = (__CUSTOM_END + (__preinit_array_end - __preinit_array_start))
+
+.init_array     0x200007cc        0xc load address 0x00005490
+                0x200007cc                __init_array_start = .
+ *(SORT_BY_NAME(.init_array.*))
+ .init_array.00000
+                0x200007cc        0x4 d:/yuntuide/tools/bin/../lib/gcc/arm-none-eabi/10.3.1/../../../../arm-none-eabi/lib/thumb/v6-m/nofp\libg.a(lib_a-__call_atexit.o)
+ *(.init_array)
+ .init_array    0x200007d0        0x4 d:/yuntuide/tools/bin/../lib/gcc/arm-none-eabi/10.3.1/thumb/v6-m/nofp/crtbegin.o
+ *(SORT_BY_NAME(.fini_array.*))
+ *(.fini_array)
+ .fini_array    0x200007d4        0x4 d:/yuntuide/tools/bin/../lib/gcc/arm-none-eabi/10.3.1/thumb/v6-m/nofp/crtbegin.o
+                0x200007d8                __init_array_end = .
+
+.bss            0x200007d8      0x4f8 load address 0x0000549c
+                0x200007d8                . = ALIGN (0x4)
+                0x200007d8                __BSS_START = .
+                0x200007d8                __bss_start__ = .
+ *(.bss)
+ .bss           0x200007d8       0x1c d:/yuntuide/tools/bin/../lib/gcc/arm-none-eabi/10.3.1/thumb/v6-m/nofp/crtbegin.o
+ *(.bss*)
+ .bss.diag_config
+                0x200007f4        0x6 App\Diag\Diag.o
+ .bss.diag_count
+                0x200007fa        0x1 App\Diag\Diag.o
+ *fill*         0x200007fb        0x1 
+ .bss.lamp_status
+                0x200007fc       0x1e App\LightControl\LightControl.o
+ *fill*         0x2000081a        0x2 
+ .bss.pwrM_Context
+                0x2000081c       0x8e App\PwrM\PwrM.o
+ *fill*         0x200008aa        0x2 
+ .bss.thderaM_ctx
+                0x200008ac       0x1e App\TherDerate\TherDerate.o
+ .bss.time_step
+                0x200008ca        0x1 App\TherDerate\TherDerate.o
+ .bss.ecu_state
+                0x200008cb        0x1 Ecu\EcuM\EcuM.o
+ .bss.Adc_Group0Result
+                0x200008cc       0x3c Ecu\IoHwAb\src\IoHwAb.o
+                0x200008cc                Adc_Group0Result
+ .bss.Adc_Group1Result
+                0x20000908       0x3c Ecu\IoHwAb\src\IoHwAb.o
+                0x20000908                Adc_Group1Result
+ .bss.IoHwAb_Adc_Measure_Setp
+                0x20000944        0x1 Ecu\IoHwAb\src\IoHwAb.o
+ *fill*         0x20000945        0x1 
+ .bss.TimeFlag  0x20000946        0x2 Ecu\IoHwAb\src\IoHwAb.o
+ .bss.IO_Scan_Tim_Cnt
+                0x20000948        0x1 Ecu\IoHwAb\src\IoHwAb_InPut.o
+                0x20000948                IO_Scan_Tim_Cnt
+ *fill*         0x20000949        0x3 
+ .bss.IoHwAb_Sig_In
+                0x2000094c       0x18 Ecu\IoHwAb\src\IoHwAb_InPut.o
+ .bss.Lv_Result_Buffer
+                0x20000964        0xa Ecu\IoHwAb\src\IoHwAb_InPut.o
+ .bss.Lv_Save_Cnt
+                0x2000096e        0x1 Ecu\IoHwAb\src\IoHwAb_InPut.o
+ *fill*         0x2000096f        0x1 
+ .bss.IoHwAb_Temp_In_Value
+                0x20000970        0x2 Ecu\IoHwAb\src\IoHwAb_Temp.o
+ *fill*         0x20000972        0x2 
+ .bss.Temp_Result_Buffer
+                0x20000974        0xc Ecu\IoHwAb\src\IoHwAb_Temp.o
+ .bss.Temp_Save_Cnt
+                0x20000980        0x1 Ecu\IoHwAb\src\IoHwAb_Temp.o
+ *fill*         0x20000981        0x3 
+ .bss.IoHwAb_Voltage_In_Mv
+                0x20000984        0xa Ecu\IoHwAb\src\IoHwAb_Voltage.o
+ *fill*         0x2000098e        0x2 
+ .bss.Voltage_Result_Buffer
+                0x20000990       0x28 Ecu\IoHwAb\src\IoHwAb_Voltage.o
+ .bss.Voltage_Save_Cnt
+                0x200009b8        0x1 Ecu\IoHwAb\src\IoHwAb_Voltage.o
+ *fill*         0x200009b9        0x3 
+ .bss.tmConfig  0x200009bc        0x4 Ecu\Tm\Tm.o
+ .bss.Adc_ConfigPtr
+                0x200009c0        0x4 Mcal\Adc\Source\Adc.o
+                0x200009c0                Adc_ConfigPtr
+ .bss.Adc_GroupResult
+                0x200009c4       0x20 Mcal\Adc\Source\Adc.o
+                0x200009c4                Adc_GroupResult
+ .bss.Adc_HwStatus
+                0x200009e4        0xe Mcal\Adc\Source\Adc.o
+                0x200009e4                Adc_HwStatus
+ .bss.Adc_IsDriverInit
+                0x200009f2        0x1 Mcal\Adc\Source\Adc.o
+ *fill*         0x200009f3        0x1 
+ .bss.Gpt_ConfigPtr
+                0x200009f4        0x4 Mcal\Gpt\src\Gpt.o
+ .bss.Gpt_Mode  0x200009f8        0x1 Mcal\Gpt\src\Gpt.o
+                0x200009f8                Gpt_Mode
+ .bss.Gpt_State
+                0x200009f9        0x1 Mcal\Gpt\src\Gpt.o
+                0x200009f9                Gpt_State
+ *fill*         0x200009fa        0x2 
+ .bss.Lptmr_Info
+                0x200009fc       0x18 Mcal\Gpt\src\Gpt_Lld_Lptmr.o
+ .bss.Ptmr_ChannelInfo
+                0x20000a14       0x50 Mcal\Gpt\src\Gpt_Lld_Ptmr.o
+ .bss.Mcu_ConfigPtr
+                0x20000a64        0x4 Mcal\Mcu\src\Mcu.o
+ .bss.g_clockManCallbacksArr
+                0x20000a68        0x4 Mcal\Mcu\src\Mcu_PBcfg.o
+                0x20000a68                g_clockManCallbacksArr
+ .bss.Pwm_DriverState
+                0x20000a6c       0x14 Mcal\Pwm\src\Pwm.o
+ .bss.Wdg_Timeout
+                0x20000a80        0x4 Mcal\Wdg\src\Wdg.o
+ .bss.ETMR0_CM_ConfigTrigConfChannels
+                0x20000a84        0x0 Mcal\board\etmr_config.o
+                0x20000a84                ETMR0_CM_ConfigTrigConfChannels
+ .bss.ETMR0_CM_Config_State
+                0x20000a84      0x104 Mcal\board\etmr_config.o
+                0x20000a84                ETMR0_CM_Config_State
+ .bss.ETMR0_PWM_ConfigDeadConfig
+                0x20000b88        0x6 Mcal\board\etmr_config.o
+                0x20000b88                ETMR0_PWM_ConfigDeadConfig
+ *fill*         0x20000b8e        0x2 
+ .bss.ETMR1_CM_ConfigTrigConfChannels
+                0x20000b90        0x0 Mcal\board\etmr_config.o
+                0x20000b90                ETMR1_CM_ConfigTrigConfChannels
+ .bss.ETMR1_CM_Config_State
+                0x20000b90      0x104 Mcal\board\etmr_config.o
+                0x20000b90                ETMR1_CM_Config_State
+ .bss.ETMR1_PWM_ConfigDeadConfig
+                0x20000c94        0x6 Mcal\board\etmr_config.o
+                0x20000c94                ETMR1_PWM_ConfigDeadConfig
+ *fill*         0x20000c9a        0x2 
+ .bss.g_clockState
+                0x20000c9c       0x10 Mcal\platform\drivers\src\clock\YTM32B1Lx\clock_YTM32B1Lx.o
+ .bss.g_fxoscClkFreq
+                0x20000cac        0x4 Mcal\platform\drivers\src\clock\YTM32B1Lx\clock_YTM32B1Lx.o
+ .bss.g_sxoscClkFreq
+                0x20000cb0        0x4 Mcal\platform\drivers\src\clock\YTM32B1Lx\clock_YTM32B1Lx.o
+ .bss.etmrStatePtr
+                0x20000cb4        0xc Mcal\platform\drivers\src\etmr\etmr_common.o
+                0x20000cb4                etmrStatePtr
+ .bss.g_interruptDisableCount
+                0x20000cc0        0x4 Mcal\platform\drivers\src\interrupt\interrupt_manager.o
+ .bss.s_lptmrClkFreq
+                0x20000cc4        0x4 Mcal\platform\drivers\src\lptmr\lptmr_driver.o
+ .bss.s_ptmrSourceClockFrequency
+                0x20000cc8        0x4 Mcal\platform\drivers\src\ptmr\ptmr_driver.o
+ .bss.__lock___atexit_recursive_mutex
+                0x20000ccc        0x1 d:/yuntuide/tools/bin/../lib/gcc/arm-none-eabi/10.3.1/../../../../arm-none-eabi/lib/thumb/v6-m/nofp\libg.a(lib_a-lock.o)
+                0x20000ccc                __lock___atexit_recursive_mutex
+ *(COMMON)
+                0x20000cd0                . = ALIGN (0x4)
+ *fill*         0x20000ccd        0x3 
+                0x20000cd0                __bss_end__ = .
+                0x20000cd0                __BSS_END = .
+
+.heap           0x20000cd0        0x0
+                0x20000cd0                . = ALIGN (0x8)
+                0x20000cd0                __end__ = .
+                0x20000cd0                __heap_start__ = .
+                [!provide]                PROVIDE (end = .)
+                [!provide]                PROVIDE (_end = .)
+                [!provide]                PROVIDE (__end = .)
+                0x20000cd0                __HeapBase = .
+                0x20000cd0                . = (. + HEAP_SIZE)
+                0x20000cd0                __HeapLimit = .
+                0x20000cd0                __heap_limit = .
+                0x20000cd0                __heap_end__ = .
+                0x20004000                __StackTop = (ORIGIN (m_data) + LENGTH (m_data))
+                0x20003800                __StackLimit = (__StackTop - STACK_SIZE)
+                0x20004000                PROVIDE (__stack = __StackTop)
+                0x20004000                __RAM_END = __StackTop
+
+.stack          0x20003800      0x800 load address 0x000084c4
+                0x20003800                . = ALIGN (0x8)
+                0x20003800                __stack_start__ = .
+                0x20004000                . = (. + STACK_SIZE)
+ *fill*         0x20003800      0x800 
+                0x20004000                __stack_end__ = .
+
+.ARM.attributes
+                0x00000000       0x28
+ *(.ARM.attributes)
+ .ARM.attributes
+                0x00000000       0x1e d:/yuntuide/tools/bin/../lib/gcc/arm-none-eabi/10.3.1/thumb/v6-m/nofp/crti.o
+ .ARM.attributes
+                0x0000001e       0x2c d:/yuntuide/tools/bin/../lib/gcc/arm-none-eabi/10.3.1/thumb/v6-m/nofp/crtbegin.o
+ .ARM.attributes
+                0x0000004a       0x2c App\Diag\Diag.o
+ .ARM.attributes
+                0x00000076       0x2c App\LightControl\LightControl.o
+ .ARM.attributes
+                0x000000a2       0x2c App\PwrM\PwrM.o
+ .ARM.attributes
+                0x000000ce       0x2c App\TherDerate\TherDerate.o
+ .ARM.attributes
+                0x000000fa       0x2c App\main.o
+ .ARM.attributes
+                0x00000126       0x2c Ecu\EcuM\EcuM.o
+ .ARM.attributes
+                0x00000152       0x2c Ecu\IoHwAb\src\IoHwAb.o
+ .ARM.attributes
+                0x0000017e       0x2c Ecu\IoHwAb\src\IoHwAb_InPut.o
+ .ARM.attributes
+                0x000001aa       0x2c Ecu\IoHwAb\src\IoHwAb_OutPut.o
+ .ARM.attributes
+                0x000001d6       0x2c Ecu\IoHwAb\src\IoHwAb_Temp.o
+ .ARM.attributes
+                0x00000202       0x2c Ecu\IoHwAb\src\IoHwAb_Voltage.o
+ .ARM.attributes
+                0x0000022e       0x2c Ecu\Tm\Tm.o
+ .ARM.attributes
+                0x0000025a       0x2c Mcal\Adc\Source\Adc.o
+ .ARM.attributes
+                0x00000286       0x2c Mcal\Adc\Source\Adc_Lld.o
+ .ARM.attributes
+                0x000002b2       0x2c Mcal\Adc\Source\Adc_PBcfg.o
+ .ARM.attributes
+                0x000002de       0x2c Mcal\Dio\src\Dio.o
+ .ARM.attributes
+                0x0000030a       0x2c Mcal\Gpt\src\Gpt.o
+ .ARM.attributes
+                0x00000336       0x2c Mcal\Gpt\src\Gpt_Lld_Lptmr.o
+ .ARM.attributes
+                0x00000362       0x2c Mcal\Gpt\src\Gpt_Lld_Ptmr.o
+ .ARM.attributes
+                0x0000038e       0x2c Mcal\Gpt\src\Gpt_Mld.o
+ .ARM.attributes
+                0x000003ba       0x2c Mcal\Gpt\src\Gpt_PBcfg.o
+ .ARM.attributes
+                0x000003e6       0x2c Mcal\Mcu\src\Mcu.o
+ .ARM.attributes
+                0x00000412       0x2c Mcal\Mcu\src\Mcu_PBcfg.o
+ .ARM.attributes
+                0x0000043e       0x2c Mcal\Port\src\Port.o
+ .ARM.attributes
+                0x0000046a       0x2c Mcal\Port\src\Port_PBcfg.o
+ .ARM.attributes
+                0x00000496       0x2c Mcal\Pwm\src\Pwm.o
+ .ARM.attributes
+                0x000004c2       0x2c Mcal\Pwm\src\Pwm_Mld.o
+ .ARM.attributes
+                0x000004ee       0x2c Mcal\Pwm\src\Pwm_PBcfg.o
+ .ARM.attributes
+                0x0000051a       0x2c Mcal\Wdg\src\Wdg.o
+ .ARM.attributes
+                0x00000546       0x2c Mcal\Wdg\src\Wdg_PBcfg.o
+ .ARM.attributes
+                0x00000572       0x2c Mcal\board\etmr_config.o
+ .ARM.attributes
+                0x0000059e       0x2c Mcal\board\lptmr_config.o
+ .ARM.attributes
+                0x000005ca       0x2c Mcal\board\ptmr_config.o
+ .ARM.attributes
+                0x000005f6       0x2c Mcal\board\wdg_config.o
+ .ARM.attributes
+                0x00000622       0x1b Mcal\platform\devices\YTM32B1LE0\startup\gcc\YTM32B1LE0_startup_gcc.o
+ .ARM.attributes
+                0x0000063d       0x2c Mcal\platform\devices\YTM32B1LE0\startup\system_YTM32B1LE0.o
+ .ARM.attributes
+                0x00000669       0x2c Mcal\platform\devices\startup.o
+ .ARM.attributes
+                0x00000695       0x2c Mcal\platform\drivers\src\adc\adc_driver.o
+ .ARM.attributes
+                0x000006c1       0x2c Mcal\platform\drivers\src\clock\YTM32B1Lx\clock_YTM32B1Lx.o
+ .ARM.attributes
+                0x000006ed       0x2c Mcal\platform\drivers\src\etmr\etmr_common.o
+ .ARM.attributes
+                0x00000719       0x2c Mcal\platform\drivers\src\etmr\etmr_hw_access.o
+ .ARM.attributes
+                0x00000745       0x2c Mcal\platform\drivers\src\etmr\etmr_ic_driver.o
+ .ARM.attributes
+                0x00000771       0x2c Mcal\platform\drivers\src\etmr\etmr_pwm_driver.o
+ .ARM.attributes
+                0x0000079d       0x2c Mcal\platform\drivers\src\interrupt\interrupt_manager.o
+ .ARM.attributes
+                0x000007c9       0x2c Mcal\platform\drivers\src\lptmr\lptmr_driver.o
+ .ARM.attributes
+                0x000007f5       0x2c Mcal\platform\drivers\src\lptmr\lptmr_hw_access.o
+ .ARM.attributes
+                0x00000821       0x2c Mcal\platform\drivers\src\pins\pins_port_hw_access.o
+ .ARM.attributes
+                0x0000084d       0x2c Mcal\platform\drivers\src\ptmr\ptmr_driver.o
+ .ARM.attributes
+                0x00000879       0x2c Mcal\platform\drivers\src\wdg\wdg_driver.o
+ .ARM.attributes
+                0x000008a5       0x2c Mcal\platform\drivers\src\wdg\wdg_hw_access.o
+ .ARM.attributes
+                0x000008d1       0x1e d:/yuntuide/tools/bin/../lib/gcc/arm-none-eabi/10.3.1/thumb/v6-m/nofp\libgcc.a(_udivsi3.o)
+ .ARM.attributes
+                0x000008ef       0x1e d:/yuntuide/tools/bin/../lib/gcc/arm-none-eabi/10.3.1/thumb/v6-m/nofp\libgcc.a(_divsi3.o)
+ .ARM.attributes
+                0x0000090d       0x1e d:/yuntuide/tools/bin/../lib/gcc/arm-none-eabi/10.3.1/thumb/v6-m/nofp\libgcc.a(_dvmd_tls.o)
+ .ARM.attributes
+                0x0000092b       0x1e d:/yuntuide/tools/bin/../lib/gcc/arm-none-eabi/10.3.1/thumb/v6-m/nofp\libgcc.a(_aeabi_uldivmod.o)
+ .ARM.attributes
+                0x00000949       0x2c d:/yuntuide/tools/bin/../lib/gcc/arm-none-eabi/10.3.1/thumb/v6-m/nofp\libgcc.a(_muldi3.o)
+ .ARM.attributes
+                0x00000975       0x2c d:/yuntuide/tools/bin/../lib/gcc/arm-none-eabi/10.3.1/thumb/v6-m/nofp\libgcc.a(_udivmoddi4.o)
+ .ARM.attributes
+                0x000009a1       0x1e d:/yuntuide/tools/bin/../lib/gcc/arm-none-eabi/10.3.1/thumb/v6-m/nofp\libgcc.a(_clzdi2.o)
+ .ARM.attributes
+                0x000009bf       0x1e d:/yuntuide/tools/bin/../lib/gcc/arm-none-eabi/10.3.1/thumb/v6-m/nofp\libgcc.a(_clzsi2.o)
+ .ARM.attributes
+                0x000009dd       0x2c d:/yuntuide/tools/bin/../lib/gcc/arm-none-eabi/10.3.1/../../../../arm-none-eabi/lib/thumb/v6-m/nofp\libg.a(lib_a-impure.o)
+ .ARM.attributes
+                0x00000a09       0x2c d:/yuntuide/tools/bin/../lib/gcc/arm-none-eabi/10.3.1/../../../../arm-none-eabi/lib/thumb/v6-m/nofp\libg.a(lib_a-memset.o)
+ .ARM.attributes
+                0x00000a35       0x2c d:/yuntuide/tools/bin/../lib/gcc/arm-none-eabi/10.3.1/../../../../arm-none-eabi/lib/thumb/v6-m/nofp\libg.a(lib_a-__call_atexit.o)
+ .ARM.attributes
+                0x00000a61       0x2c d:/yuntuide/tools/bin/../lib/gcc/arm-none-eabi/10.3.1/../../../../arm-none-eabi/lib/thumb/v6-m/nofp\libg.a(lib_a-atexit.o)
+ .ARM.attributes
+                0x00000a8d       0x2c d:/yuntuide/tools/bin/../lib/gcc/arm-none-eabi/10.3.1/../../../../arm-none-eabi/lib/thumb/v6-m/nofp\libg.a(lib_a-fini.o)
+ .ARM.attributes
+                0x00000ab9       0x2c d:/yuntuide/tools/bin/../lib/gcc/arm-none-eabi/10.3.1/../../../../arm-none-eabi/lib/thumb/v6-m/nofp\libg.a(lib_a-lock.o)
+ .ARM.attributes
+                0x00000ae5       0x2c d:/yuntuide/tools/bin/../lib/gcc/arm-none-eabi/10.3.1/../../../../arm-none-eabi/lib/thumb/v6-m/nofp\libg.a(lib_a-__atexit.o)
+                0x00000001                ASSERT ((__rom_end <= (ORIGIN (m_text) + LENGTH (m_text))), Region m_text overflowed!)
+                0x00000001                ASSERT ((__StackLimit >= __HeapLimit), region m_data overflowed with stack and heap)
+OUTPUT(KX11_LV.elf elf32-littlearm)
+LOAD linker stubs
+
+.debug_info     0x00000000    0x230bc
+ .debug_info    0x00000000      0x433 App\Diag\Diag.o
+ .debug_info    0x00000433      0x698 App\LightControl\LightControl.o
+ .debug_info    0x00000acb      0x5da App\PwrM\PwrM.o
+ .debug_info    0x000010a5      0x7bc App\TherDerate\TherDerate.o
+ .debug_info    0x00001861      0x17c App\main.o
+ .debug_info    0x000019dd     0x2439 Ecu\EcuM\EcuM.o
+ .debug_info    0x00003e16      0x8ed Ecu\IoHwAb\src\IoHwAb.o
+ .debug_info    0x00004703      0x52c Ecu\IoHwAb\src\IoHwAb_InPut.o
+ .debug_info    0x00004c2f      0x471 Ecu\IoHwAb\src\IoHwAb_OutPut.o
+ .debug_info    0x000050a0      0x434 Ecu\IoHwAb\src\IoHwAb_Temp.o
+ .debug_info    0x000054d4      0x4f0 Ecu\IoHwAb\src\IoHwAb_Voltage.o
+ .debug_info    0x000059c4      0x40f Ecu\Tm\Tm.o
+ .debug_info    0x00005dd3     0x138a Mcal\Adc\Source\Adc.o
+ .debug_info    0x0000715d      0xa41 Mcal\Adc\Source\Adc_Lld.o
+ .debug_info    0x00007b9e      0x611 Mcal\Adc\Source\Adc_PBcfg.o
+ .debug_info    0x000081af      0x410 Mcal\Dio\src\Dio.o
+ .debug_info    0x000085bf      0x9cc Mcal\Gpt\src\Gpt.o
+ .debug_info    0x00008f8b      0x8b9 Mcal\Gpt\src\Gpt_Lld_Lptmr.o
+ .debug_info    0x00009844      0xaf5 Mcal\Gpt\src\Gpt_Lld_Ptmr.o
+ .debug_info    0x0000a339      0xc00 Mcal\Gpt\src\Gpt_Mld.o
+ .debug_info    0x0000af39      0x641 Mcal\Gpt\src\Gpt_PBcfg.o
+ .debug_info    0x0000b57a      0xaa4 Mcal\Mcu\src\Mcu.o
+ .debug_info    0x0000c01e      0xafb Mcal\Mcu\src\Mcu_PBcfg.o
+ .debug_info    0x0000cb19      0x4be Mcal\Port\src\Port.o
+ .debug_info    0x0000cfd7      0x5ad Mcal\Port\src\Port_PBcfg.o
+ .debug_info    0x0000d584      0xed8 Mcal\Pwm\src\Pwm.o
+ .debug_info    0x0000e45c      0xbe3 Mcal\Pwm\src\Pwm_Mld.o
+ .debug_info    0x0000f03f      0xd3c Mcal\Pwm\src\Pwm_PBcfg.o
+ .debug_info    0x0000fd7b      0x3c6 Mcal\Wdg\src\Wdg.o
+ .debug_info    0x00010141      0x1cb Mcal\Wdg\src\Wdg_PBcfg.o
+ .debug_info    0x0001030c      0xb4d Mcal\board\etmr_config.o
+ .debug_info    0x00010e59      0x25d Mcal\board\lptmr_config.o
+ .debug_info    0x000110b6      0x176 Mcal\board\ptmr_config.o
+ .debug_info    0x0001122c      0x177 Mcal\board\wdg_config.o
+ .debug_info    0x000113a3       0x26 Mcal\platform\devices\YTM32B1LE0\startup\gcc\YTM32B1LE0_startup_gcc.o
+ .debug_info    0x000113c9      0x47d Mcal\platform\devices\YTM32B1LE0\startup\system_YTM32B1LE0.o
+ .debug_info    0x00011846      0x284 Mcal\platform\devices\startup.o
+ .debug_info    0x00011aca     0x2649 Mcal\platform\drivers\src\adc\adc_driver.o
+ .debug_info    0x00014113     0x241b Mcal\platform\drivers\src\clock\YTM32B1Lx\clock_YTM32B1Lx.o
+ .debug_info    0x0001652e     0x25cd Mcal\platform\drivers\src\etmr\etmr_common.o
+ .debug_info    0x00018afb     0x1695 Mcal\platform\drivers\src\etmr\etmr_hw_access.o
+ .debug_info    0x0001a190     0x14fd Mcal\platform\drivers\src\etmr\etmr_ic_driver.o
+ .debug_info    0x0001b68d     0x21a4 Mcal\platform\drivers\src\etmr\etmr_pwm_driver.o
+ .debug_info    0x0001d831      0x843 Mcal\platform\drivers\src\interrupt\interrupt_manager.o
+ .debug_info    0x0001e074     0x2098 Mcal\platform\drivers\src\lptmr\lptmr_driver.o
+ .debug_info    0x0002010c      0x155 Mcal\platform\drivers\src\lptmr\lptmr_hw_access.o
+ .debug_info    0x00020261      0x5e0 Mcal\platform\drivers\src\pins\pins_port_hw_access.o
+ .debug_info    0x00020841     0x155f Mcal\platform\drivers\src\ptmr\ptmr_driver.o
+ .debug_info    0x00021da0      0xcbc Mcal\platform\drivers\src\wdg\wdg_driver.o
+ .debug_info    0x00022a5c      0x660 Mcal\platform\drivers\src\wdg\wdg_hw_access.o
+
+.debug_abbrev   0x00000000     0x6056
+ .debug_abbrev  0x00000000      0x178 App\Diag\Diag.o
+ .debug_abbrev  0x00000178      0x250 App\LightControl\LightControl.o
+ .debug_abbrev  0x000003c8      0x21a App\PwrM\PwrM.o
+ .debug_abbrev  0x000005e2      0x2a6 App\TherDerate\TherDerate.o
+ .debug_abbrev  0x00000888       0x66 App\main.o
+ .debug_abbrev  0x000008ee      0x21c Ecu\EcuM\EcuM.o
+ .debug_abbrev  0x00000b0a      0x20d Ecu\IoHwAb\src\IoHwAb.o
+ .debug_abbrev  0x00000d17      0x1bd Ecu\IoHwAb\src\IoHwAb_InPut.o
+ .debug_abbrev  0x00000ed4      0x181 Ecu\IoHwAb\src\IoHwAb_OutPut.o
+ .debug_abbrev  0x00001055      0x194 Ecu\IoHwAb\src\IoHwAb_Temp.o
+ .debug_abbrev  0x000011e9      0x197 Ecu\IoHwAb\src\IoHwAb_Voltage.o
+ .debug_abbrev  0x00001380      0x199 Ecu\Tm\Tm.o
+ .debug_abbrev  0x00001519      0x305 Mcal\Adc\Source\Adc.o
+ .debug_abbrev  0x0000181e      0x207 Mcal\Adc\Source\Adc_Lld.o
+ .debug_abbrev  0x00001a25       0xdb Mcal\Adc\Source\Adc_PBcfg.o
+ .debug_abbrev  0x00001b00      0x1bd Mcal\Dio\src\Dio.o
+ .debug_abbrev  0x00001cbd      0x20c Mcal\Gpt\src\Gpt.o
+ .debug_abbrev  0x00001ec9      0x1e8 Mcal\Gpt\src\Gpt_Lld_Lptmr.o
+ .debug_abbrev  0x000020b1      0x277 Mcal\Gpt\src\Gpt_Lld_Ptmr.o
+ .debug_abbrev  0x00002328      0x22b Mcal\Gpt\src\Gpt_Mld.o
+ .debug_abbrev  0x00002553       0xd6 Mcal\Gpt\src\Gpt_PBcfg.o
+ .debug_abbrev  0x00002629      0x1a2 Mcal\Mcu\src\Mcu.o
+ .debug_abbrev  0x000027cb      0x142 Mcal\Mcu\src\Mcu_PBcfg.o
+ .debug_abbrev  0x0000290d      0x160 Mcal\Port\src\Port.o
+ .debug_abbrev  0x00002a6d      0x142 Mcal\Port\src\Port_PBcfg.o
+ .debug_abbrev  0x00002baf      0x1f8 Mcal\Pwm\src\Pwm.o
+ .debug_abbrev  0x00002da7      0x18a Mcal\Pwm\src\Pwm_Mld.o
+ .debug_abbrev  0x00002f31      0x148 Mcal\Pwm\src\Pwm_PBcfg.o
+ .debug_abbrev  0x00003079      0x128 Mcal\Wdg\src\Wdg.o
+ .debug_abbrev  0x000031a1       0xa7 Mcal\Wdg\src\Wdg_PBcfg.o
+ .debug_abbrev  0x00003248      0x14a Mcal\board\etmr_config.o
+ .debug_abbrev  0x00003392       0x9a Mcal\board\lptmr_config.o
+ .debug_abbrev  0x0000342c       0x9a Mcal\board\ptmr_config.o
+ .debug_abbrev  0x000034c6       0x9a Mcal\board\wdg_config.o
+ .debug_abbrev  0x00003560       0x14 Mcal\platform\devices\YTM32B1LE0\startup\gcc\YTM32B1LE0_startup_gcc.o
+ .debug_abbrev  0x00003574      0x13f Mcal\platform\devices\YTM32B1LE0\startup\system_YTM32B1LE0.o
+ .debug_abbrev  0x000036b3       0xf6 Mcal\platform\devices\startup.o
+ .debug_abbrev  0x000037a9      0x3d8 Mcal\platform\drivers\src\adc\adc_driver.o
+ .debug_abbrev  0x00003b81      0x4b9 Mcal\platform\drivers\src\clock\YTM32B1Lx\clock_YTM32B1Lx.o
+ .debug_abbrev  0x0000403a      0x3d5 Mcal\platform\drivers\src\etmr\etmr_common.o
+ .debug_abbrev  0x0000440f      0x2b4 Mcal\platform\drivers\src\etmr\etmr_hw_access.o
+ .debug_abbrev  0x000046c3      0x376 Mcal\platform\drivers\src\etmr\etmr_ic_driver.o
+ .debug_abbrev  0x00004a39      0x3d6 Mcal\platform\drivers\src\etmr\etmr_pwm_driver.o
+ .debug_abbrev  0x00004e0f      0x270 Mcal\platform\drivers\src\interrupt\interrupt_manager.o
+ .debug_abbrev  0x0000507f      0x3a8 Mcal\platform\drivers\src\lptmr\lptmr_driver.o
+ .debug_abbrev  0x00005427       0xd1 Mcal\platform\drivers\src\lptmr\lptmr_hw_access.o
+ .debug_abbrev  0x000054f8      0x21c Mcal\platform\drivers\src\pins\pins_port_hw_access.o
+ .debug_abbrev  0x00005714      0x44e Mcal\platform\drivers\src\ptmr\ptmr_driver.o
+ .debug_abbrev  0x00005b62      0x30b Mcal\platform\drivers\src\wdg\wdg_driver.o
+ .debug_abbrev  0x00005e6d      0x1e9 Mcal\platform\drivers\src\wdg\wdg_hw_access.o
+
+.debug_loc      0x00000000     0xe3c1
+ .debug_loc     0x00000000       0xa4 App\Diag\Diag.o
+ .debug_loc     0x000000a4       0xea App\LightControl\LightControl.o
+ .debug_loc     0x0000018e      0x160 App\PwrM\PwrM.o
+ .debug_loc     0x000002ee      0x555 App\TherDerate\TherDerate.o
+ .debug_loc     0x00000843      0x40f Ecu\IoHwAb\src\IoHwAb.o
+ .debug_loc     0x00000c52      0x1ed Ecu\IoHwAb\src\IoHwAb_InPut.o
+ .debug_loc     0x00000e3f      0x2f2 Ecu\IoHwAb\src\IoHwAb_OutPut.o
+ .debug_loc     0x00001131      0x153 Ecu\IoHwAb\src\IoHwAb_Temp.o
+ .debug_loc     0x00001284      0x285 Ecu\IoHwAb\src\IoHwAb_Voltage.o
+ .debug_loc     0x00001509      0x2c8 Ecu\Tm\Tm.o
+ .debug_loc     0x000017d1      0xb13 Mcal\Adc\Source\Adc.o
+ .debug_loc     0x000022e4      0x43a Mcal\Adc\Source\Adc_Lld.o
+ .debug_loc     0x0000271e      0x1d6 Mcal\Dio\src\Dio.o
+ .debug_loc     0x000028f4      0x31e Mcal\Gpt\src\Gpt.o
+ .debug_loc     0x00002c12      0x18a Mcal\Gpt\src\Gpt_Lld_Lptmr.o
+ .debug_loc     0x00002d9c      0x552 Mcal\Gpt\src\Gpt_Lld_Ptmr.o
+ .debug_loc     0x000032ee      0x48b Mcal\Gpt\src\Gpt_Mld.o
+ .debug_loc     0x00003779       0xb1 Mcal\Mcu\src\Mcu.o
+ .debug_loc     0x0000382a       0x55 Mcal\Port\src\Port.o
+ .debug_loc     0x0000387f      0x29e Mcal\Pwm\src\Pwm.o
+ .debug_loc     0x00003b1d       0xc3 Mcal\Pwm\src\Pwm_Mld.o
+ .debug_loc     0x00003be0       0x74 Mcal\Wdg\src\Wdg.o
+ .debug_loc     0x00003c54       0x44 Mcal\platform\devices\YTM32B1LE0\startup\system_YTM32B1LE0.o
+ .debug_loc     0x00003c98      0x17a Mcal\platform\devices\startup.o
+ .debug_loc     0x00003e12     0x12da Mcal\platform\drivers\src\adc\adc_driver.o
+ .debug_loc     0x000050ec     0x14fd Mcal\platform\drivers\src\clock\YTM32B1Lx\clock_YTM32B1Lx.o
+ .debug_loc     0x000065e9     0x1581 Mcal\platform\drivers\src\etmr\etmr_common.o
+ .debug_loc     0x00007b6a     0x1357 Mcal\platform\drivers\src\etmr\etmr_hw_access.o
+ .debug_loc     0x00008ec1      0xd8d Mcal\platform\drivers\src\etmr\etmr_ic_driver.o
+ .debug_loc     0x00009c4e     0x181c Mcal\platform\drivers\src\etmr\etmr_pwm_driver.o
+ .debug_loc     0x0000b46a      0x300 Mcal\platform\drivers\src\interrupt\interrupt_manager.o
+ .debug_loc     0x0000b76a     0x179d Mcal\platform\drivers\src\lptmr\lptmr_driver.o
+ .debug_loc     0x0000cf07       0x23 Mcal\platform\drivers\src\lptmr\lptmr_hw_access.o
+ .debug_loc     0x0000cf2a      0x1e7 Mcal\platform\drivers\src\pins\pins_port_hw_access.o
+ .debug_loc     0x0000d111      0xbb5 Mcal\platform\drivers\src\ptmr\ptmr_driver.o
+ .debug_loc     0x0000dcc6      0x51e Mcal\platform\drivers\src\wdg\wdg_driver.o
+ .debug_loc     0x0000e1e4      0x1dd Mcal\platform\drivers\src\wdg\wdg_hw_access.o
+
+.debug_aranges  0x00000000      0xda0
+ .debug_aranges
+                0x00000000       0x30 App\Diag\Diag.o
+ .debug_aranges
+                0x00000030       0x30 App\LightControl\LightControl.o
+ .debug_aranges
+                0x00000060       0x30 App\PwrM\PwrM.o
+ .debug_aranges
+                0x00000090       0x30 App\TherDerate\TherDerate.o
+ .debug_aranges
+                0x000000c0       0x20 App\main.o
+ .debug_aranges
+                0x000000e0       0x28 Ecu\EcuM\EcuM.o
+ .debug_aranges
+                0x00000108       0x58 Ecu\IoHwAb\src\IoHwAb.o
+ .debug_aranges
+                0x00000160       0x40 Ecu\IoHwAb\src\IoHwAb_InPut.o
+ .debug_aranges
+                0x000001a0       0x30 Ecu\IoHwAb\src\IoHwAb_OutPut.o
+ .debug_aranges
+                0x000001d0       0x38 Ecu\IoHwAb\src\IoHwAb_Temp.o
+ .debug_aranges
+                0x00000208       0x38 Ecu\IoHwAb\src\IoHwAb_Voltage.o
+ .debug_aranges
+                0x00000240       0x40 Ecu\Tm\Tm.o
+ .debug_aranges
+                0x00000280       0x68 Mcal\Adc\Source\Adc.o
+ .debug_aranges
+                0x000002e8       0x68 Mcal\Adc\Source\Adc_Lld.o
+ .debug_aranges
+                0x00000350       0x18 Mcal\Adc\Source\Adc_PBcfg.o
+ .debug_aranges
+                0x00000368       0x28 Mcal\Dio\src\Dio.o
+ .debug_aranges
+                0x00000390       0x40 Mcal\Gpt\src\Gpt.o
+ .debug_aranges
+                0x000003d0       0x60 Mcal\Gpt\src\Gpt_Lld_Lptmr.o
+ .debug_aranges
+                0x00000430       0x68 Mcal\Gpt\src\Gpt_Lld_Ptmr.o
+ .debug_aranges
+                0x00000498       0x58 Mcal\Gpt\src\Gpt_Mld.o
+ .debug_aranges
+                0x000004f0       0x18 Mcal\Gpt\src\Gpt_PBcfg.o
+ .debug_aranges
+                0x00000508       0x28 Mcal\Mcu\src\Mcu.o
+ .debug_aranges
+                0x00000530       0x18 Mcal\Mcu\src\Mcu_PBcfg.o
+ .debug_aranges
+                0x00000548       0x20 Mcal\Port\src\Port.o
+ .debug_aranges
+                0x00000568       0x18 Mcal\Port\src\Port_PBcfg.o
+ .debug_aranges
+                0x00000580       0x30 Mcal\Pwm\src\Pwm.o
+ .debug_aranges
+                0x000005b0       0x28 Mcal\Pwm\src\Pwm_Mld.o
+ .debug_aranges
+                0x000005d8       0x18 Mcal\Pwm\src\Pwm_PBcfg.o
+ .debug_aranges
+                0x000005f0       0x28 Mcal\Wdg\src\Wdg.o
+ .debug_aranges
+                0x00000618       0x18 Mcal\Wdg\src\Wdg_PBcfg.o
+ .debug_aranges
+                0x00000630       0x18 Mcal\board\etmr_config.o
+ .debug_aranges
+                0x00000648       0x18 Mcal\board\lptmr_config.o
+ .debug_aranges
+                0x00000660       0x18 Mcal\board\ptmr_config.o
+ .debug_aranges
+                0x00000678       0x18 Mcal\board\wdg_config.o
+ .debug_aranges
+                0x00000690       0x20 Mcal\platform\devices\YTM32B1LE0\startup\gcc\YTM32B1LE0_startup_gcc.o
+ .debug_aranges
+                0x000006b0       0x30 Mcal\platform\devices\YTM32B1LE0\startup\system_YTM32B1LE0.o
+ .debug_aranges
+                0x000006e0       0x20 Mcal\platform\devices\startup.o
+ .debug_aranges
+                0x00000700      0x100 Mcal\platform\drivers\src\adc\adc_driver.o
+ .debug_aranges
+                0x00000800       0x60 Mcal\platform\drivers\src\clock\YTM32B1Lx\clock_YTM32B1Lx.o
+ .debug_aranges
+                0x00000860       0xb0 Mcal\platform\drivers\src\etmr\etmr_common.o
+ .debug_aranges
+                0x00000910      0x108 Mcal\platform\drivers\src\etmr\etmr_hw_access.o
+ .debug_aranges
+                0x00000a18       0x80 Mcal\platform\drivers\src\etmr\etmr_ic_driver.o
+ .debug_aranges
+                0x00000a98       0x68 Mcal\platform\drivers\src\etmr\etmr_pwm_driver.o
+ .debug_aranges
+                0x00000b00       0x68 Mcal\platform\drivers\src\interrupt\interrupt_manager.o
+ .debug_aranges
+                0x00000b68       0xa8 Mcal\platform\drivers\src\lptmr\lptmr_driver.o
+ .debug_aranges
+                0x00000c10       0x20 Mcal\platform\drivers\src\lptmr\lptmr_hw_access.o
+ .debug_aranges
+                0x00000c30       0x28 Mcal\platform\drivers\src\pins\pins_port_hw_access.o
+ .debug_aranges
+                0x00000c58       0xa0 Mcal\platform\drivers\src\ptmr\ptmr_driver.o
+ .debug_aranges
+                0x00000cf8       0x70 Mcal\platform\drivers\src\wdg\wdg_driver.o
+ .debug_aranges
+                0x00000d68       0x38 Mcal\platform\drivers\src\wdg\wdg_hw_access.o
+
+.debug_ranges   0x00000000     0x1298
+ .debug_ranges  0x00000000       0x20 App\Diag\Diag.o
+ .debug_ranges  0x00000020       0xb0 App\LightControl\LightControl.o
+ .debug_ranges  0x000000d0       0x98 App\PwrM\PwrM.o
+ .debug_ranges  0x00000168       0xe8 App\TherDerate\TherDerate.o
+ .debug_ranges  0x00000250       0x10 App\main.o
+ .debug_ranges  0x00000260       0x18 Ecu\EcuM\EcuM.o
+ .debug_ranges  0x00000278       0x78 Ecu\IoHwAb\src\IoHwAb.o
+ .debug_ranges  0x000002f0       0x30 Ecu\IoHwAb\src\IoHwAb_InPut.o
+ .debug_ranges  0x00000320       0x20 Ecu\IoHwAb\src\IoHwAb_OutPut.o
+ .debug_ranges  0x00000340       0x28 Ecu\IoHwAb\src\IoHwAb_Temp.o
+ .debug_ranges  0x00000368       0x28 Ecu\IoHwAb\src\IoHwAb_Voltage.o
+ .debug_ranges  0x00000390       0x48 Ecu\Tm\Tm.o
+ .debug_ranges  0x000003d8       0xd8 Mcal\Adc\Source\Adc.o
+ .debug_ranges  0x000004b0       0x58 Mcal\Adc\Source\Adc_Lld.o
+ .debug_ranges  0x00000508       0x18 Mcal\Dio\src\Dio.o
+ .debug_ranges  0x00000520       0x50 Mcal\Gpt\src\Gpt.o
+ .debug_ranges  0x00000570       0x50 Mcal\Gpt\src\Gpt_Lld_Lptmr.o
+ .debug_ranges  0x000005c0       0x58 Mcal\Gpt\src\Gpt_Lld_Ptmr.o
+ .debug_ranges  0x00000618       0x48 Mcal\Gpt\src\Gpt_Mld.o
+ .debug_ranges  0x00000660       0x18 Mcal\Mcu\src\Mcu.o
+ .debug_ranges  0x00000678       0x10 Mcal\Port\src\Port.o
+ .debug_ranges  0x00000688       0x20 Mcal\Pwm\src\Pwm.o
+ .debug_ranges  0x000006a8       0x18 Mcal\Pwm\src\Pwm_Mld.o
+ .debug_ranges  0x000006c0       0x18 Mcal\Wdg\src\Wdg.o
+ .debug_ranges  0x000006d8       0x20 Mcal\platform\devices\YTM32B1LE0\startup\system_YTM32B1LE0.o
+ .debug_ranges  0x000006f8       0x10 Mcal\platform\devices\startup.o
+ .debug_ranges  0x00000708      0x168 Mcal\platform\drivers\src\adc\adc_driver.o
+ .debug_ranges  0x00000870      0x1c0 Mcal\platform\drivers\src\clock\YTM32B1Lx\clock_YTM32B1Lx.o
+ .debug_ranges  0x00000a30      0x130 Mcal\platform\drivers\src\etmr\etmr_common.o
+ .debug_ranges  0x00000b60      0x110 Mcal\platform\drivers\src\etmr\etmr_hw_access.o
+ .debug_ranges  0x00000c70       0xb8 Mcal\platform\drivers\src\etmr\etmr_ic_driver.o
+ .debug_ranges  0x00000d28      0x190 Mcal\platform\drivers\src\etmr\etmr_pwm_driver.o
+ .debug_ranges  0x00000eb8       0x88 Mcal\platform\drivers\src\interrupt\interrupt_manager.o
+ .debug_ranges  0x00000f40      0x188 Mcal\platform\drivers\src\lptmr\lptmr_driver.o
+ .debug_ranges  0x000010c8       0x10 Mcal\platform\drivers\src\lptmr\lptmr_hw_access.o
+ .debug_ranges  0x000010d8       0x18 Mcal\platform\drivers\src\pins\pins_port_hw_access.o
+ .debug_ranges  0x000010f0       0xa8 Mcal\platform\drivers\src\ptmr\ptmr_driver.o
+ .debug_ranges  0x00001198       0x90 Mcal\platform\drivers\src\wdg\wdg_driver.o
+ .debug_ranges  0x00001228       0x70 Mcal\platform\drivers\src\wdg\wdg_hw_access.o
+
+.debug_line     0x00000000    0x10a47
+ .debug_line    0x00000000      0x348 App\Diag\Diag.o
+ .debug_line    0x00000348      0x519 App\LightControl\LightControl.o
+ .debug_line    0x00000861      0x403 App\PwrM\PwrM.o
+ .debug_line    0x00000c64      0x4f6 App\TherDerate\TherDerate.o
+ .debug_line    0x0000115a      0x1f7 App\main.o
+ .debug_line    0x00001351      0x6d5 Ecu\EcuM\EcuM.o
+ .debug_line    0x00001a26      0x52f Ecu\IoHwAb\src\IoHwAb.o
+ .debug_line    0x00001f55      0x516 Ecu\IoHwAb\src\IoHwAb_InPut.o
+ .debug_line    0x0000246b      0x438 Ecu\IoHwAb\src\IoHwAb_OutPut.o
+ .debug_line    0x000028a3      0x361 Ecu\IoHwAb\src\IoHwAb_Temp.o
+ .debug_line    0x00002c04      0x42c Ecu\IoHwAb\src\IoHwAb_Voltage.o
+ .debug_line    0x00003030      0x353 Ecu\Tm\Tm.o
+ .debug_line    0x00003383      0xbb5 Mcal\Adc\Source\Adc.o
+ .debug_line    0x00003f38      0x51d Mcal\Adc\Source\Adc_Lld.o
+ .debug_line    0x00004455      0x28a Mcal\Adc\Source\Adc_PBcfg.o
+ .debug_line    0x000046df      0x35a Mcal\Dio\src\Dio.o
+ .debug_line    0x00004a39      0x473 Mcal\Gpt\src\Gpt.o
+ .debug_line    0x00004eac      0x48a Mcal\Gpt\src\Gpt_Lld_Lptmr.o
+ .debug_line    0x00005336      0x4bc Mcal\Gpt\src\Gpt_Lld_Ptmr.o
+ .debug_line    0x000057f2      0x510 Mcal\Gpt\src\Gpt_Mld.o
+ .debug_line    0x00005d02      0x239 Mcal\Gpt\src\Gpt_PBcfg.o
+ .debug_line    0x00005f3b      0x32e Mcal\Mcu\src\Mcu.o
+ .debug_line    0x00006269      0x2a5 Mcal\Mcu\src\Mcu_PBcfg.o
+ .debug_line    0x0000650e      0x2f1 Mcal\Port\src\Port.o
+ .debug_line    0x000067ff      0x295 Mcal\Port\src\Port_PBcfg.o
+ .debug_line    0x00006a94      0x4c6 Mcal\Pwm\src\Pwm.o
+ .debug_line    0x00006f5a      0x2a0 Mcal\Pwm\src\Pwm_Mld.o
+ .debug_line    0x000071fa      0x311 Mcal\Pwm\src\Pwm_PBcfg.o
+ .debug_line    0x0000750b      0x293 Mcal\Wdg\src\Wdg.o
+ .debug_line    0x0000779e      0x229 Mcal\Wdg\src\Wdg_PBcfg.o
+ .debug_line    0x000079c7      0x19f Mcal\board\etmr_config.o
+ .debug_line    0x00007b66      0x12f Mcal\board\lptmr_config.o
+ .debug_line    0x00007c95      0x12c Mcal\board\ptmr_config.o
+ .debug_line    0x00007dc1      0x19f Mcal\board\wdg_config.o
+ .debug_line    0x00007f60       0xab Mcal\platform\devices\YTM32B1LE0\startup\gcc\YTM32B1LE0_startup_gcc.o
+ .debug_line    0x0000800b      0x24e Mcal\platform\devices\YTM32B1LE0\startup\system_YTM32B1LE0.o
+ .debug_line    0x00008259      0x1e3 Mcal\platform\devices\startup.o
+ .debug_line    0x0000843c     0x110d Mcal\platform\drivers\src\adc\adc_driver.o
+ .debug_line    0x00009549     0x10ef Mcal\platform\drivers\src\clock\YTM32B1Lx\clock_YTM32B1Lx.o
+ .debug_line    0x0000a638     0x100c Mcal\platform\drivers\src\etmr\etmr_common.o
+ .debug_line    0x0000b644      0xc78 Mcal\platform\drivers\src\etmr\etmr_hw_access.o
+ .debug_line    0x0000c2bc      0xa9d Mcal\platform\drivers\src\etmr\etmr_ic_driver.o
+ .debug_line    0x0000cd59     0x1054 Mcal\platform\drivers\src\etmr\etmr_pwm_driver.o
+ .debug_line    0x0000ddad      0x527 Mcal\platform\drivers\src\interrupt\interrupt_manager.o
+ .debug_line    0x0000e2d4      0xedd Mcal\platform\drivers\src\lptmr\lptmr_driver.o
+ .debug_line    0x0000f1b1      0x198 Mcal\platform\drivers\src\lptmr\lptmr_hw_access.o
+ .debug_line    0x0000f349      0x3a2 Mcal\platform\drivers\src\pins\pins_port_hw_access.o
+ .debug_line    0x0000f6eb      0x8da Mcal\platform\drivers\src\ptmr\ptmr_driver.o
+ .debug_line    0x0000ffc5      0x5c2 Mcal\platform\drivers\src\wdg\wdg_driver.o
+ .debug_line    0x00010587      0x4c0 Mcal\platform\drivers\src\wdg\wdg_hw_access.o
+
+.debug_str      0x00000000     0x8a15
+ .debug_str     0x00000000      0x501 App\Diag\Diag.o
+                                0x563 (size before relaxing)
+ .debug_str     0x00000501      0x18d App\LightControl\LightControl.o
+                                0x5d7 (size before relaxing)
+ .debug_str     0x0000068e      0x17c App\PwrM\PwrM.o
+                                0x625 (size before relaxing)
+ .debug_str     0x0000080a      0x219 App\TherDerate\TherDerate.o
+                                0x71e (size before relaxing)
+ .debug_str     0x00000a23       0x32 App\main.o
+                                0x23c (size before relaxing)
+ .debug_str     0x00000a55     0x2bf4 Ecu\EcuM\EcuM.o
+                               0x311a (size before relaxing)
+ .debug_str     0x00003649      0x32f Ecu\IoHwAb\src\IoHwAb.o
+                                0x870 (size before relaxing)
+ .debug_str     0x00003978      0x131 Ecu\IoHwAb\src\IoHwAb_InPut.o
+                                0x620 (size before relaxing)
+ .debug_str     0x00003aa9       0xd8 Ecu\IoHwAb\src\IoHwAb_OutPut.o
+                                0x55c (size before relaxing)
+ .debug_str     0x00003b81       0x75 Ecu\IoHwAb\src\IoHwAb_Temp.o
+                                0x595 (size before relaxing)
+ .debug_str     0x00003bf6       0x93 Ecu\IoHwAb\src\IoHwAb_Voltage.o
+                                0x61d (size before relaxing)
+ .debug_str     0x00003c89       0x97 Ecu\Tm\Tm.o
+                                0x3aa (size before relaxing)
+ .debug_str     0x00003d20      0x43e Mcal\Adc\Source\Adc.o
+                                0xd3e (size before relaxing)
+ .debug_str     0x0000415e       0xed Mcal\Adc\Source\Adc_Lld.o
+                                0xa08 (size before relaxing)
+ .debug_str     0x0000424b       0x6a Mcal\Adc\Source\Adc_PBcfg.o
+                                0x89e (size before relaxing)
+ .debug_str     0x000042b5       0xba Mcal\Dio\src\Dio.o
+                                0x33d (size before relaxing)
+ .debug_str     0x0000436f      0x210 Mcal\Gpt\src\Gpt.o
+                                0xbd9 (size before relaxing)
+ .debug_str     0x0000457f      0x54f Mcal\Gpt\src\Gpt_Lld_Lptmr.o
+                                0xd7e (size before relaxing)
+ .debug_str     0x00004ace      0x40c Mcal\Gpt\src\Gpt_Lld_Ptmr.o
+                                0xb45 (size before relaxing)
+ .debug_str     0x00004eda       0xf4 Mcal\Gpt\src\Gpt_Mld.o
+                                0xe82 (size before relaxing)
+ .debug_str     0x00004fce       0xcc Mcal\Gpt\src\Gpt_PBcfg.o
+                                0x9a1 (size before relaxing)
+ .debug_str     0x0000509a       0x7b Mcal\Mcu\src\Mcu.o
+                               0x11fd (size before relaxing)
+ .debug_str     0x00005115      0x20d Mcal\Mcu\src\Mcu_PBcfg.o
+                               0x135d (size before relaxing)
+ .debug_str     0x00005322       0x25 Mcal\Port\src\Port.o
+                                0x635 (size before relaxing)
+ .debug_str     0x00005347       0x3a Mcal\Port\src\Port_PBcfg.o
+                                0x816 (size before relaxing)
+ .debug_str     0x00005381       0xe3 Mcal\Pwm\src\Pwm.o
+                               0x11d7 (size before relaxing)
+ .debug_str     0x00005464       0x8a Mcal\Pwm\src\Pwm_Mld.o
+                                0xeed (size before relaxing)
+ .debug_str     0x000054ee       0xb4 Mcal\Pwm\src\Pwm_PBcfg.o
+                               0x114d (size before relaxing)
+ .debug_str     0x000055a2       0x55 Mcal\Wdg\src\Wdg.o
+                                0x524 (size before relaxing)
+ .debug_str     0x000055f7       0x2b Mcal\Wdg\src\Wdg_PBcfg.o
+                                0x2ce (size before relaxing)
+ .debug_str     0x00005622      0x163 Mcal\board\etmr_config.o
+                                0xee2 (size before relaxing)
+ .debug_str     0x00005785       0x20 Mcal\board\lptmr_config.o
+                                0x5c8 (size before relaxing)
+ .debug_str     0x000057a5       0x1f Mcal\board\ptmr_config.o
+                                0x2a9 (size before relaxing)
+ .debug_str     0x000057c4       0x1e Mcal\board\wdg_config.o
+                                0x283 (size before relaxing)
+ .debug_str     0x000057e2       0x5a Mcal\platform\devices\YTM32B1LE0\startup\gcc\YTM32B1LE0_startup_gcc.o
+                                 0x9c (size before relaxing)
+ .debug_str     0x0000583c      0x1b7 Mcal\platform\devices\YTM32B1LE0\startup\system_YTM32B1LE0.o
+                                0x34c (size before relaxing)
+ .debug_str     0x000059f3      0x178 Mcal\platform\devices\startup.o
+                                0x31a (size before relaxing)
+ .debug_str     0x00005b6b      0x714 Mcal\platform\drivers\src\adc\adc_driver.o
+                               0x1846 (size before relaxing)
+ .debug_str     0x0000627f      0x69e Mcal\platform\drivers\src\clock\YTM32B1Lx\clock_YTM32B1Lx.o
+                               0x18f3 (size before relaxing)
+ .debug_str     0x0000691d      0x91e Mcal\platform\drivers\src\etmr\etmr_common.o
+                               0x1cf6 (size before relaxing)
+ .debug_str     0x0000723b      0x45d Mcal\platform\drivers\src\etmr\etmr_hw_access.o
+                                0x7da (size before relaxing)
+ .debug_str     0x00007698      0x374 Mcal\platform\drivers\src\etmr\etmr_ic_driver.o
+                               0x10f4 (size before relaxing)
+ .debug_str     0x00007a0c      0x34a Mcal\platform\drivers\src\etmr\etmr_pwm_driver.o
+                               0x1656 (size before relaxing)
+ .debug_str     0x00007d56      0x20d Mcal\platform\drivers\src\interrupt\interrupt_manager.o
+                                0x683 (size before relaxing)
+ .debug_str     0x00007f63      0x51f Mcal\platform\drivers\src\lptmr\lptmr_driver.o
+                               0x14da (size before relaxing)
+ .debug_str     0x00008482       0x38 Mcal\platform\drivers\src\lptmr\lptmr_hw_access.o
+                                0x1ff (size before relaxing)
+ .debug_str     0x000084ba       0x72 Mcal\platform\drivers\src\pins\pins_port_hw_access.o
+                                0x67b (size before relaxing)
+ .debug_str     0x0000852c      0x2c4 Mcal\platform\drivers\src\ptmr\ptmr_driver.o
+                               0x11dc (size before relaxing)
+ .debug_str     0x000087f0      0x1bc Mcal\platform\drivers\src\wdg\wdg_driver.o
+                                0xdc4 (size before relaxing)
+ .debug_str     0x000089ac       0x69 Mcal\platform\drivers\src\wdg\wdg_hw_access.o
+                                0xa5b (size before relaxing)
+
+.comment        0x00000000       0x49
+ .comment       0x00000000       0x49 App\Diag\Diag.o
+                                 0x4a (size before relaxing)
+ .comment       0x00000049       0x4a App\LightControl\LightControl.o
+ .comment       0x00000049       0x4a App\PwrM\PwrM.o
+ .comment       0x00000049       0x4a App\TherDerate\TherDerate.o
+ .comment       0x00000049       0x4a App\main.o
+ .comment       0x00000049       0x4a Ecu\EcuM\EcuM.o
+ .comment       0x00000049       0x4a Ecu\IoHwAb\src\IoHwAb.o
+ .comment       0x00000049       0x4a Ecu\IoHwAb\src\IoHwAb_InPut.o
+ .comment       0x00000049       0x4a Ecu\IoHwAb\src\IoHwAb_OutPut.o
+ .comment       0x00000049       0x4a Ecu\IoHwAb\src\IoHwAb_Temp.o
+ .comment       0x00000049       0x4a Ecu\IoHwAb\src\IoHwAb_Voltage.o
+ .comment       0x00000049       0x4a Ecu\Tm\Tm.o
+ .comment       0x00000049       0x4a Mcal\Adc\Source\Adc.o
+ .comment       0x00000049       0x4a Mcal\Adc\Source\Adc_Lld.o
+ .comment       0x00000049       0x4a Mcal\Adc\Source\Adc_PBcfg.o
+ .comment       0x00000049       0x4a Mcal\Dio\src\Dio.o
+ .comment       0x00000049       0x4a Mcal\Gpt\src\Gpt.o
+ .comment       0x00000049       0x4a Mcal\Gpt\src\Gpt_Lld_Lptmr.o
+ .comment       0x00000049       0x4a Mcal\Gpt\src\Gpt_Lld_Ptmr.o
+ .comment       0x00000049       0x4a Mcal\Gpt\src\Gpt_Mld.o
+ .comment       0x00000049       0x4a Mcal\Gpt\src\Gpt_PBcfg.o
+ .comment       0x00000049       0x4a Mcal\Mcu\src\Mcu.o
+ .comment       0x00000049       0x4a Mcal\Mcu\src\Mcu_PBcfg.o
+ .comment       0x00000049       0x4a Mcal\Port\src\Port.o
+ .comment       0x00000049       0x4a Mcal\Port\src\Port_PBcfg.o
+ .comment       0x00000049       0x4a Mcal\Pwm\src\Pwm.o
+ .comment       0x00000049       0x4a Mcal\Pwm\src\Pwm_Mld.o
+ .comment       0x00000049       0x4a Mcal\Pwm\src\Pwm_PBcfg.o
+ .comment       0x00000049       0x4a Mcal\Wdg\src\Wdg.o
+ .comment       0x00000049       0x4a Mcal\Wdg\src\Wdg_PBcfg.o
+ .comment       0x00000049       0x4a Mcal\board\etmr_config.o
+ .comment       0x00000049       0x4a Mcal\board\lptmr_config.o
+ .comment       0x00000049       0x4a Mcal\board\ptmr_config.o
+ .comment       0x00000049       0x4a Mcal\board\wdg_config.o
+ .comment       0x00000049       0x4a Mcal\platform\devices\YTM32B1LE0\startup\system_YTM32B1LE0.o
+ .comment       0x00000049       0x4a Mcal\platform\devices\startup.o
+ .comment       0x00000049       0x4a Mcal\platform\drivers\src\adc\adc_driver.o
+ .comment       0x00000049       0x4a Mcal\platform\drivers\src\clock\YTM32B1Lx\clock_YTM32B1Lx.o
+ .comment       0x00000049       0x4a Mcal\platform\drivers\src\etmr\etmr_common.o
+ .comment       0x00000049       0x4a Mcal\platform\drivers\src\etmr\etmr_hw_access.o
+ .comment       0x00000049       0x4a Mcal\platform\drivers\src\etmr\etmr_ic_driver.o
+ .comment       0x00000049       0x4a Mcal\platform\drivers\src\etmr\etmr_pwm_driver.o
+ .comment       0x00000049       0x4a Mcal\platform\drivers\src\interrupt\interrupt_manager.o
+ .comment       0x00000049       0x4a Mcal\platform\drivers\src\lptmr\lptmr_driver.o
+ .comment       0x00000049       0x4a Mcal\platform\drivers\src\lptmr\lptmr_hw_access.o
+ .comment       0x00000049       0x4a Mcal\platform\drivers\src\pins\pins_port_hw_access.o
+ .comment       0x00000049       0x4a Mcal\platform\drivers\src\ptmr\ptmr_driver.o
+ .comment       0x00000049       0x4a Mcal\platform\drivers\src\wdg\wdg_driver.o
+ .comment       0x00000049       0x4a Mcal\platform\drivers\src\wdg\wdg_hw_access.o
+
+.debug_frame    0x00000000     0x1e84
+ .debug_frame   0x00000000       0x50 App\Diag\Diag.o
+ .debug_frame   0x00000050       0x5c App\LightControl\LightControl.o
+ .debug_frame   0x000000ac       0x74 App\PwrM\PwrM.o
+ .debug_frame   0x00000120       0x64 App\TherDerate\TherDerate.o
+ .debug_frame   0x00000184       0x28 App\main.o
+ .debug_frame   0x000001ac       0x40 Ecu\EcuM\EcuM.o
+ .debug_frame   0x000001ec       0xd0 Ecu\IoHwAb\src\IoHwAb.o
+ .debug_frame   0x000002bc       0x8c Ecu\IoHwAb\src\IoHwAb_InPut.o
+ .debug_frame   0x00000348       0x64 Ecu\IoHwAb\src\IoHwAb_OutPut.o
+ .debug_frame   0x000003ac       0x64 Ecu\IoHwAb\src\IoHwAb_Temp.o
+ .debug_frame   0x00000410       0x74 Ecu\IoHwAb\src\IoHwAb_Voltage.o
+ .debug_frame   0x00000484       0x8c Ecu\Tm\Tm.o
+ .debug_frame   0x00000510      0x138 Mcal\Adc\Source\Adc.o
+ .debug_frame   0x00000648      0x110 Mcal\Adc\Source\Adc_Lld.o
+ .debug_frame   0x00000758       0x38 Mcal\Dio\src\Dio.o
+ .debug_frame   0x00000790       0xa0 Mcal\Gpt\src\Gpt.o
+ .debug_frame   0x00000830       0xdc Mcal\Gpt\src\Gpt_Lld_Lptmr.o
+ .debug_frame   0x0000090c      0x11c Mcal\Gpt\src\Gpt_Lld_Ptmr.o
+ .debug_frame   0x00000a28       0xd0 Mcal\Gpt\src\Gpt_Mld.o
+ .debug_frame   0x00000af8       0x38 Mcal\Mcu\src\Mcu.o
+ .debug_frame   0x00000b30       0x2c Mcal\Port\src\Port.o
+ .debug_frame   0x00000b5c       0x68 Mcal\Pwm\src\Pwm.o
+ .debug_frame   0x00000bc4       0x44 Mcal\Pwm\src\Pwm_Mld.o
+ .debug_frame   0x00000c08       0x40 Mcal\Wdg\src\Wdg.o
+ .debug_frame   0x00000c48       0x40 Mcal\platform\devices\YTM32B1LE0\startup\system_YTM32B1LE0.o
+ .debug_frame   0x00000c88       0x2c Mcal\platform\devices\startup.o
+ .debug_frame   0x00000cb4      0x220 Mcal\platform\drivers\src\adc\adc_driver.o
+ .debug_frame   0x00000ed4       0xfc Mcal\platform\drivers\src\clock\YTM32B1Lx\clock_YTM32B1Lx.o
+ .debug_frame   0x00000fd0      0x1f8 Mcal\platform\drivers\src\etmr\etmr_common.o
+ .debug_frame   0x000011c8      0x1f0 Mcal\platform\drivers\src\etmr\etmr_hw_access.o
+ .debug_frame   0x000013b8      0x14c Mcal\platform\drivers\src\etmr\etmr_ic_driver.o
+ .debug_frame   0x00001504      0x174 Mcal\platform\drivers\src\etmr\etmr_pwm_driver.o
+ .debug_frame   0x00001678       0xc4 Mcal\platform\drivers\src\interrupt\interrupt_manager.o
+ .debug_frame   0x0000173c      0x198 Mcal\platform\drivers\src\lptmr\lptmr_driver.o
+ .debug_frame   0x000018d4       0x20 Mcal\platform\drivers\src\lptmr\lptmr_hw_access.o
+ .debug_frame   0x000018f4       0x3c Mcal\platform\drivers\src\pins\pins_port_hw_access.o
+ .debug_frame   0x00001930      0x188 Mcal\platform\drivers\src\ptmr\ptmr_driver.o
+ .debug_frame   0x00001ab8       0xec Mcal\platform\drivers\src\wdg\wdg_driver.o
+ .debug_frame   0x00001ba4       0x6c Mcal\platform\drivers\src\wdg\wdg_hw_access.o
+ .debug_frame   0x00001c10       0x20 d:/yuntuide/tools/bin/../lib/gcc/arm-none-eabi/10.3.1/thumb/v6-m/nofp\libgcc.a(_udivsi3.o)
+ .debug_frame   0x00001c30       0x20 d:/yuntuide/tools/bin/../lib/gcc/arm-none-eabi/10.3.1/thumb/v6-m/nofp\libgcc.a(_divsi3.o)
+ .debug_frame   0x00001c50       0x34 d:/yuntuide/tools/bin/../lib/gcc/arm-none-eabi/10.3.1/thumb/v6-m/nofp\libgcc.a(_muldi3.o)
+ .debug_frame   0x00001c84       0x3c d:/yuntuide/tools/bin/../lib/gcc/arm-none-eabi/10.3.1/thumb/v6-m/nofp\libgcc.a(_udivmoddi4.o)
+ .debug_frame   0x00001cc0       0x30 d:/yuntuide/tools/bin/../lib/gcc/arm-none-eabi/10.3.1/../../../../arm-none-eabi/lib/thumb/v6-m/nofp\libg.a(lib_a-memset.o)
+ .debug_frame   0x00001cf0       0x54 d:/yuntuide/tools/bin/../lib/gcc/arm-none-eabi/10.3.1/../../../../arm-none-eabi/lib/thumb/v6-m/nofp\libg.a(lib_a-__call_atexit.o)
+ .debug_frame   0x00001d44       0x28 d:/yuntuide/tools/bin/../lib/gcc/arm-none-eabi/10.3.1/../../../../arm-none-eabi/lib/thumb/v6-m/nofp\libg.a(lib_a-atexit.o)
+ .debug_frame   0x00001d6c       0x2c d:/yuntuide/tools/bin/../lib/gcc/arm-none-eabi/10.3.1/../../../../arm-none-eabi/lib/thumb/v6-m/nofp\libg.a(lib_a-fini.o)
+ .debug_frame   0x00001d98       0xb0 d:/yuntuide/tools/bin/../lib/gcc/arm-none-eabi/10.3.1/../../../../arm-none-eabi/lib/thumb/v6-m/nofp\libg.a(lib_a-lock.o)
+ .debug_frame   0x00001e48       0x3c d:/yuntuide/tools/bin/../lib/gcc/arm-none-eabi/10.3.1/../../../../arm-none-eabi/lib/thumb/v6-m/nofp\libg.a(lib_a-__atexit.o)

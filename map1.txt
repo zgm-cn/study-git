@@ -1,0 +1,30 @@
+import re
+
+def parse_map_file(map_path):
+    file_stats = {}
+    current_file = None
+    
+    with open(map_path, 'r') as f:
+        for line in f:
+            # 匹配目标文件行 (e.g., "App\LightControl\LightControl.o")
+            file_match = re.search(r'(\S+\.o)\)?$', line.strip())
+            if file_match:
+                current_file = file_match.group(1)
+                if current_file not in file_stats:
+                    file_stats[current_file] = {'text': 0, 'rodata': 0, 'data': 0, 'bss': 0}
+            
+            # 匹配段大小 (e.g., ".text 0x00000000 0x1c")
+            if current_file:
+                segment_match = re.search(r'\.(text|rodata|data|bss)\s+0x\w+\s+0x(\w+)', line)
+                if segment_match:
+                    seg_type = segment_match.group(1)
+                    size = int(segment_match.group(2), 16)
+                    file_stats[current_file][seg_type] += size
+    
+    # 计算每个文件的 FLASH 和 RAM
+    for file, stats in file_stats.items():
+        flash = stats['text'] + stats['rodata'] + stats['data']
+        ram = stats['data'] + stats['bss']
+        print(f"{file}: FLASH={flash} bytes, RAM={ram} bytes")
+    
+    return file_stats
